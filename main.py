@@ -1,7 +1,7 @@
 import time
 import requests
 from config import WATCHLIST, DISCOUNT_THRESHOLD
-from notifier import send_telegram
+from notifier import send_email
 from analyzer import calculate_discount
 
 already_reported = set()
@@ -30,7 +30,7 @@ def scan():
         already_reported.add(key)
         msg = f"🚨 DEAL FOUND\n\n{name}\n\nPrice: €{min_price}\nAverage: €{mean_price}\nDiscount: {round(discount*100,2)}%"
         print(msg)
-        send_telegram(msg)
+        send_email(msg)
 
 if __name__ == "__main__":
     try:
