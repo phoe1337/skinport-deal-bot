@@ -33,9 +33,8 @@ def scan():
         send_telegram(msg)
 
 if __name__ == "__main__":
-    while True:
-        try:
-            scan()
-        except Exception as e:
-            print("ERROR:", e)
-        time.sleep(300)
+    try:
+        scan()
+    except Exception as e:
+        print("ERROR:", e)
+        raise
