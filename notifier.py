@@ -17,7 +17,7 @@ def send_email(message):
 
     msg = EmailMessage()
 
-    msg["Subject"] = "Skinport Deal Found"
+    msg["Subject"] = "Skinport Deal Digest"
     msg["From"] = EMAIL_FROM
     msg["To"] = EMAIL_TO
 
