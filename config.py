@@ -1,7 +1,7 @@
 WATCHLIST = [
     "Talon Knife",
     "Karambit",
-    "Skeleton Knife",
+    "Skeleton Knife"
 ]
 
 TARGET_FINISHES = [
@@ -9,8 +9,7 @@ TARGET_FINISHES = [
     "Gamma Doppler",
     "Marble Fade",
     "Slaughter",
-    "Crimson Web",
+    "Crimson Web"
 ]
 
-# 20%-kal kezdeném, hogy lássuk van-e találat
-DISCOUNT_THRESHOLD = 0.20
+DISCOUNT_THRESHOLD = 0.10
