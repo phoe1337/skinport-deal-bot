@@ -1,4 +1,8 @@
-def calculate_discount(min_price, average_price):
-    if average_price is None or average_price <= 0:
+def calculate_discount(price, average):
+    if not price or not average:
         return None
-    return (average_price - min_price) / average_price
+
+    if average <= 0:
+        return None
+
+    return (average - price) / average
