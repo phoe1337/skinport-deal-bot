@@ -1,4 +1,5 @@
 import requests
+from urllib.parse import quote
 
 from config import (
     WATCHLIST,
@@ -8,8 +9,6 @@ from config import (
 
 from notifier import send_email
 from analyzer import calculate_discount
-
-already_reported = set()
 
 
 def fetch_market():
@@ -78,62 +77,53 @@ def scan():
         if discount is None:
             continue
 
-        matching_items.append({
-            "name": name,
-            "price": min_price,
-            "average": mean_price,
-            "discount": discount
-        })
+        if discount < DISCOUNT_THRESHOLD:
+            continue
+
+        search_link = (
+            f"https://skinport.com/market?search={quote(name)}"
+        )
+
+        matching_items.append(
+            {
+                "name": name,
+                "price": min_price,
+                "average": mean_price,
+                "discount": discount,
+                "link": search_link
+            }
+        )
 
     matching_items.sort(
         key=lambda x: x["discount"],
         reverse=True
     )
 
-    print(f"Found {len(matching_items)} matching knives")
+    print(f"Found {len(matching_items)} deals")
 
-    for item in matching_items[:20]:
+    if not matching_items:
+        print("No deals found")
+        return
 
-        print(
-            f"{item['name']} | "
-            f"Price={item['price']} | "
-            f"Average={item['average']} | "
-            f"Discount={item['discount']:.2%}"
-        )
+    email_body = "🚨 SKINPORT DEAL DIGEST 🚨\n\n"
 
-    deals_sent = 0
+    for idx, item in enumerate(matching_items, start=1):
 
-    for item in matching_items:
-
-        if item["discount"] < DISCOUNT_THRESHOLD:
-            continue
-
-        key = f"{item['name']}:{item['price']}"
-
-        if key in already_reported:
-            continue
-
-        already_reported.add(key)
-
-        message = (
-            f"🚨 KNIFE DEAL FOUND\n\n"
+        email_body += (
+            f"{idx}.\n"
             f"{item['name']}\n\n"
             f"Price: €{item['price']}\n"
             f"Average: €{item['average']}\n"
             f"Discount: {item['discount']:.2%}\n"
+            f"Link: {item['link']}\n\n"
+            f"{'-'*40}\n\n"
         )
 
-        send_email(message)
+    send_email(email_body)
 
-        deals_sent += 1
-
-        print(
-            f"SENT -> "
-            f"{item['name']} "
-            f"({item['discount']:.2%})"
-        )
-
-    print(f"Total alerts sent: {deals_sent}")
+    print(
+        f"Email sent with {len(matching_items)} deals"
+    )
 
 
 if __name__ == "__main__":
