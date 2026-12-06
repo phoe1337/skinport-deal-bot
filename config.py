@@ -1,9 +1,16 @@
 WATCHLIST = [
-    "Skeleton Knife | Case Hardened",
-    "Paracord Knife | Case Hardened",
-    "Karambit | Doppler",
-    "M9 Bayonet | Doppler",
-    "AK-47 | Wild Lotus"
+    "Talon Knife",
+    "Karambit",
+    "Skeleton Knife",
 ]
 
-DISCOUNT_THRESHOLD = 0.15
+TARGET_FINISHES = [
+    "Doppler",
+    "Gamma Doppler",
+    "Marble Fade",
+    "Slaughter",
+    "Crimson Web",
+]
+
+# 20%-kal kezdeném, hogy lássuk van-e találat
+DISCOUNT_THRESHOLD = 0.20
