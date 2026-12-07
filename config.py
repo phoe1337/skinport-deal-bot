@@ -1,9 +1,3 @@
-WATCHLIST = [
-    "Karambit",
-    "Talon Knife",
-    "Skeleton Knife"
-]
-
 TARGET_FINISHES = [
     "Doppler",
     "Gamma Doppler",
@@ -12,7 +6,7 @@ TARGET_FINISHES = [
     "Crimson Web"
 ]
 
-MIN_PRICE_DROP_EUR = 50
-MIN_PRICE_DROP_PCT = 0.03
+MIN_PRICE_DROP_EUR = 25
+MIN_PRICE_DROP_PCT = 0.02
 
 TOP_RESULTS = 10
