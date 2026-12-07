@@ -1,5 +1,4 @@
 import requests
-from urllib.parse import quote
 
 from config import (
     WATCHLIST,
@@ -65,6 +64,7 @@ def scan():
 
         min_price = item.get("min_price")
         mean_price = item.get("mean_price")
+        item_page = item.get("item_page")
 
         if min_price is None or mean_price is None:
             continue
@@ -80,17 +80,16 @@ def scan():
         if discount < DISCOUNT_THRESHOLD:
             continue
 
-        search_link = (
-            f"https://skinport.com/market?search={quote(name)}"
-        )
+        difference = mean_price - min_price
 
         matching_items.append(
             {
                 "name": name,
                 "price": min_price,
                 "average": mean_price,
+                "difference": difference,
                 "discount": discount,
-                "link": search_link
+                "link": item_page
             }
         )
 
@@ -105,18 +104,23 @@ def scan():
         print("No deals found")
         return
 
-    email_body = "🚨 SKINPORT DEAL DIGEST 🚨\n\n"
+    email_body = (
+        "🚨 SKINPORT DEAL DIGEST 🚨\n\n"
+        f"Total deals found: {len(matching_items)}\n\n"
+    )
 
     for idx, item in enumerate(matching_items, start=1):
 
         email_body += (
             f"{idx}.\n"
             f"{item['name']}\n\n"
-            f"Price: €{item['price']}\n"
-            f"Average: €{item['average']}\n"
-            f"Discount: {item['discount']:.2%}\n"
-            f"Link: {item['link']}\n\n"
-            f"{'-'*40}\n\n"
+            f"Price: €{item['price']:.2f}\n"
+            f"Average: €{item['average']:.2f}\n"
+            f"Savings: €{item['difference']:.2f}\n"
+            f"Discount: {item['discount']:.2%}\n\n"
+            f"Item Page:\n"
+            f"{item['link']}\n\n"
+            f"{'=' * 50}\n\n"
         )
 
     send_email(email_body)
