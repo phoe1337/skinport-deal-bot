@@ -1,5 +1,6 @@
 import smtplib
 import os
+import time
 
 from email.message import EmailMessage
 from dotenv import load_dotenv
@@ -13,7 +14,21 @@ EMAIL_TO = os.getenv("EMAIL_TO")
 
 def send_email(message):
 
-    print("EMAIL: preparing")
+    print("EMAIL_FROM EXISTS:", EMAIL_FROM is not None)
+    print("EMAIL_PASSWORD EXISTS:", EMAIL_PASSWORD is not None)
+    print("EMAIL_TO EXISTS:", EMAIL_TO is not None)
+
+    if not EMAIL_FROM:
+        raise Exception("EMAIL_FROM missing")
+
+    if not EMAIL_PASSWORD:
+        raise Exception("EMAIL_PASSWORD missing")
+
+    if not EMAIL_TO:
+        raise Exception("EMAIL_TO missing")
+
+    print("EMAIL_FROM:", EMAIL_FROM)
+    print("EMAIL_TO:", EMAIL_TO)
 
     msg = EmailMessage()
 
@@ -23,20 +38,17 @@ def send_email(message):
 
     msg.set_content(message)
 
-    print("EMAIL: connecting")
+    for attempt in range(3):
 
-    with smtplib.SMTP_SSL(
-        "smtp.gmail.com",
-        465
-    ) as smtp:
+        try:
 
-        smtp.login(
-            EMAIL_FROM,
-            EMAIL_PASSWORD
-        )
+            print(f"EMAIL ATTEMPT {attempt + 1}")
 
-        print("EMAIL: logged in")
+            with smtplib.SMTP_SSL(
+                "smtp.gmail.com",
+                465
+            ) as smtp:
 
-        smtp.send_message(msg)
+                print("CONNECTED TO GMAIL")
 
-        print("EMAIL: sent successfully")
+             
