@@ -51,4 +51,24 @@ def send_email(message):
 
                 print("CONNECTED TO GMAIL")
 
-             
+                smtp.login(
+                    EMAIL_FROM,
+                    EMAIL_PASSWORD
+                )
+
+                print("GMAIL LOGIN OK")
+
+                smtp.send_message(msg)
+
+                print("EMAIL SENT")
+
+                return
+
+        except Exception as e:
+
+            print("EMAIL ERROR:", str(e))
+
+            if attempt < 2:
+                time.sleep(10)
+            else:
+                raise
