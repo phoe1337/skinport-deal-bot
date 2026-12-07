@@ -63,15 +63,18 @@ def scan():
             continue
 
         min_price = item.get("min_price")
-        mean_price = item.get("mean_price")
+        reference_price = item.get("suggested_price")
         item_page = item.get("item_page")
 
-        if min_price is None or mean_price is None:
+        if min_price is None:
+            continue
+
+        if reference_price is None:
             continue
 
         discount = calculate_discount(
             min_price,
-            mean_price
+            reference_price
         )
 
         if discount is None:
@@ -80,14 +83,14 @@ def scan():
         if discount < DISCOUNT_THRESHOLD:
             continue
 
-        difference = mean_price - min_price
+        savings = reference_price - min_price
 
         matching_items.append(
             {
                 "name": name,
                 "price": min_price,
-                "average": mean_price,
-                "difference": difference,
+                "reference": reference_price,
+                "savings": savings,
                 "discount": discount,
                 "link": item_page
             }
@@ -115,8 +118,8 @@ def scan():
             f"{idx}.\n"
             f"{item['name']}\n\n"
             f"Price: €{item['price']:.2f}\n"
-            f"Average: €{item['average']:.2f}\n"
-            f"Savings: €{item['difference']:.2f}\n"
+            f"Reference Price: €{item['reference']:.2f}\n"
+            f"Savings: €{item['savings']:.2f}\n"
             f"Discount: {item['discount']:.2%}\n\n"
             f"Item Page:\n"
             f"{item['link']}\n\n"
