@@ -1,4 +1,5 @@
 def calculate_discount(price, average):
+
     if not price or not average:
         return None
 
