@@ -97,6 +97,12 @@ def fetch_sales_history(names):
 
     for item in response.json():
 
+        print(
+            "SALES HISTORY RETURNED:",
+            item["market_hash_name"],
+            item.get("version")
+        )
+
         history[
             item["market_hash_name"]
         ] = item
@@ -190,13 +196,12 @@ def scan():
             reference
         )
 
-        savings = (
-            reference - price
-        )
+        savings = reference - price
 
         score = (
             discount * 200
-            + savings / 100
+            +
+            savings / 100
         )
 
         key = (
@@ -306,11 +311,21 @@ def scan():
             d["name"]
         )
 
+        print(
+            "LOOKUP:",
+            d["name"]
+        )
+
         avg_7d = None
         avg_30d = None
         volume_30d = None
 
         if history_data:
+
+            print(
+                "FOUND HISTORY:",
+                d["name"]
+            )
 
             avg_7d = (
                 history_data
@@ -330,20 +345,21 @@ def scan():
                 .get("volume")
             )
 
-            if avg_30d:
+            print("AVG7:", avg_7d)
+            print("AVG30:", avg_30d)
+            print("VOL30:", volume_30d)
 
-                ratio = avg_30d / d["price"]
+        else:
 
-                if ratio > 2 or ratio < 0.5:
-
-                    avg_7d = None
-                    avg_30d = None
-                    volume_30d = None
+            print(
+                "NO SALES HISTORY:",
+                d["name"]
+            )
 
         badge = (
             medals[idx]
             if idx < 3
-            else f"#{idx + 1}"
+            else f"#{idx+1}"
         )
 
         report.append(
@@ -364,23 +380,17 @@ def scan():
             f"Reference €{d['reference']:.0f}"
         )
 
-        if avg_7d:
-            report.append(
-                f"7d Avg €{avg_7d:.0f}"
-            )
-        else:
-            report.append(
-                "7d Avg N/A"
-            )
+        report.append(
+            f"7d Avg €{avg_7d:.0f}"
+            if avg_7d
+            else "7d Avg N/A"
+        )
 
-        if avg_30d:
-            report.append(
-                f"30d Avg €{avg_30d:.0f}"
-            )
-        else:
-            report.append(
-                "30d Avg N/A"
-            )
+        report.append(
+            f"30d Avg €{avg_30d:.0f}"
+            if avg_30d
+            else "30d Avg N/A"
+        )
 
         report.append("")
 
@@ -392,20 +402,26 @@ def scan():
             f"Qty: {d['quantity']}"
         )
 
-        if volume_30d:
-            report.append(
-                f"30d Sales: {volume_30d}"
-            )
-        else:
-            report.append(
-                "30d Sales: N/A"
-            )
+        report.append(
+            f"30d Sales: {volume_30d}"
+            if volume_30d
+            else "30d Sales: N/A"
+        )
 
         report.append("")
+
         report.append("Market:")
-        report.append(d["link"])
+
+        report.append(
+            d["link"]
+        )
+
         report.append("")
-        report.append("────────────────────")
+
+        report.append(
+            "────────────────────"
+        )
+
         report.append("")
 
     if drops:
