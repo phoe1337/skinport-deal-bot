@@ -26,13 +26,14 @@ jobs:
       - name: Install dependencies
         run: |
           pip install -r requirements.txt
-- name: Run scanner
-  env:
-    EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
-    EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
-    EMAIL_TO: ${{ secrets.EMAIL_TO }}
-  run: |
-    python main.py
+
+      - name: Run scanner
+        env:
+          EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
+          EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+        run: |
+          python main.py
 
       - name: Commit updated price history
         run: |
