@@ -196,8 +196,7 @@ def scan():
 
         score = (
             discount * 200
-            +
-            savings / 100
+            + savings / 100
         )
 
         key = (
@@ -259,9 +258,7 @@ def scan():
             }
         )
 
-    save_history(
-        current_state
-    )
+    save_history(current_state)
 
     deals.sort(
         key=lambda x: x["score"],
@@ -303,9 +300,7 @@ def scan():
         "🥉"
     ]
 
-    for idx, d in enumerate(
-        top_deals
-    ):
+    for idx, d in enumerate(top_deals):
 
         history_data = sales_history.get(
             d["name"]
@@ -315,41 +310,40 @@ def scan():
         avg_30d = None
         volume_30d = None
 
-       if history_data:
+        if history_data:
 
-    avg_7d = (
-        history_data
-        .get("last_7_days", {})
-        .get("avg")
-    )
+            avg_7d = (
+                history_data
+                .get("last_7_days", {})
+                .get("avg")
+            )
 
-    avg_30d = (
-        history_data
-        .get("last_30_days", {})
-        .get("avg")
-    )
+            avg_30d = (
+                history_data
+                .get("last_30_days", {})
+                .get("avg")
+            )
 
-    volume_30d = (
-        history_data
-        .get("last_30_days", {})
-        .get("volume")
-    )
+            volume_30d = (
+                history_data
+                .get("last_30_days", {})
+                .get("volume")
+            )
 
-    # Hibás Doppler verzió-párosítás kiszűrése
+            if avg_30d:
 
-    if avg_30d:
+                ratio = avg_30d / d["price"]
 
-        ratio = avg_30d / d["price"]
+                if ratio > 2 or ratio < 0.5:
 
-        if ratio > 2 or ratio < 0.5:
+                    avg_7d = None
+                    avg_30d = None
+                    volume_30d = None
 
-            avg_7d = None
-            avg_30d = None
-            volume_30d = None
         badge = (
             medals[idx]
             if idx < 3
-            else f"#{idx+1}"
+            else f"#{idx + 1}"
         )
 
         report.append(
@@ -370,23 +364,23 @@ def scan():
             f"Reference €{d['reference']:.0f}"
         )
 
-      if avg_7d:
-    report.append(
-        f"7d Avg €{avg_7d:.0f}"
-    )
-else:
-    report.append(
-        "7d Avg N/A"
-    )
+        if avg_7d:
+            report.append(
+                f"7d Avg €{avg_7d:.0f}"
+            )
+        else:
+            report.append(
+                "7d Avg N/A"
+            )
 
-if avg_30d:
-    report.append(
-        f"30d Avg €{avg_30d:.0f}"
-    )
-else:
-    report.append(
-        "30d Avg N/A"
-    )
+        if avg_30d:
+            report.append(
+                f"30d Avg €{avg_30d:.0f}"
+            )
+        else:
+            report.append(
+                "30d Avg N/A"
+            )
 
         report.append("")
 
@@ -399,30 +393,19 @@ else:
         )
 
         if volume_30d:
-    report.append(
-        f"30d Sales: {volume_30d}"
-    )
-else:
-    report.append(
-        "30d Sales: N/A"
-    )
+            report.append(
+                f"30d Sales: {volume_30d}"
+            )
+        else:
+            report.append(
+                "30d Sales: N/A"
+            )
 
         report.append("")
-
-        report.append(
-            "Market:"
-        )
-
-        report.append(
-            d["link"]
-        )
-
+        report.append("Market:")
+        report.append(d["link"])
         report.append("")
-
-        report.append(
-            "────────────────────"
-        )
-
+        report.append("────────────────────")
         report.append("")
 
     if drops:
