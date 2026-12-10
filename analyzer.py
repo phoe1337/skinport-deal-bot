@@ -1,4 +1,7 @@
-def calculate_discount(price, reference_price):
+def calculate_discount(
+    price,
+    reference_price
+):
 
     if not reference_price:
         return 0
