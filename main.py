@@ -20,19 +20,36 @@ HISTORY_FILE = "price_history.json"
 
 
 def load_history():
+
     if not os.path.exists(HISTORY_FILE):
         return {}
 
     try:
-        with open(HISTORY_FILE, "r", encoding="utf-8") as f:
+        with open(
+            HISTORY_FILE,
+            "r",
+            encoding="utf-8"
+        ) as f:
+
             return json.load(f)
-    except:
+
+    except Exception:
         return {}
 
 
 def save_history(data):
-    with open(HISTORY_FILE, "w", encoding="utf-8") as f:
-        json.dump(data, f, indent=2)
+
+    with open(
+        HISTORY_FILE,
+        "w",
+        encoding="utf-8"
+    ) as f:
+
+        json.dump(
+            data,
+            f,
+            indent=2
+        )
 
 
 def fetch_market():
@@ -64,7 +81,10 @@ def finish_match(name):
 
 def is_knife(item):
 
-    market_page = item.get("market_page", "")
+    market_page = item.get(
+        "market_page",
+        ""
+    )
 
     return "/market/knife/" in market_page.lower()
 
@@ -76,6 +96,7 @@ def scan():
     market = fetch_market()
 
     current_state = {}
+
     deals = []
     drops = []
 
@@ -84,7 +105,9 @@ def scan():
         if not is_knife(item):
             continue
 
-        name = item.get("market_hash_name")
+        name = item.get(
+            "market_hash_name"
+        )
 
         if not name:
             continue
@@ -116,13 +139,12 @@ def scan():
         if reference is None:
             continue
 
-        # 1000 EUR feletti kések kizárása
         if price > MAX_PRICE_EUR:
             continue
 
         version = item.get("version")
         quantity = item.get("quantity")
-        item_page = item.get("item_page")
+
         market_page = item.get("market_page")
 
         discount = calculate_discount(
@@ -140,28 +162,30 @@ def scan():
         key = f"{name}|{version}"
 
         current_state[key] = {
-            "price": price
+            "price": price,
+            "market_page": market_page
         }
 
         deals.append(
             {
                 "name": name,
                 "version": version,
-                "quantity": quantity,
                 "price": price,
                 "reference": reference,
-                "discount": discount,
                 "savings": savings,
-                "item_page": item_page,
-                "market_page": market_page,
+                "discount": discount,
+                "quantity": quantity,
+                "link": market_page,
                 "score": score
             }
         )
 
-        if key not in history:
+        old = history.get(key)
+
+        if not old:
             continue
 
-        old_price = history[key]["price"]
+        old_price = old["price"]
 
         if price >= old_price:
             continue
@@ -187,7 +211,8 @@ def scan():
                 "old_price": old_price,
                 "new_price": price,
                 "drop_eur": drop_eur,
-                "drop_pct": drop_pct
+                "drop_pct": drop_pct,
+                "link": market_page
             }
         )
 
@@ -198,50 +223,111 @@ def scan():
         reverse=True
     )
 
-    report = "📊 SKINPORT KNIFE REPORT\n\n"
+    report = []
 
-    report += "TOP DEALS\n\n"
+    report.append(
+        "📊 SKINPORT KNIFE REPORT\n"
+    )
 
-    for idx, deal in enumerate(
+    report.append(
+        "TOP DEALS\n"
+    )
+
+    report.append(
+        "Knife | Ver | Price | Ref | Save | Disc | Qty"
+    )
+
+    report.append(
+        "-" * 70
+    )
+
+    for d in deals[:TOP_RESULTS]:
+
+        report.append(
+            f"{d['name'][:25]} | "
+            f"{str(d['version'])[:8]} | "
+            f"€{d['price']:.0f} | "
+            f"€{d['reference']:.0f} | "
+            f"€{d['savings']:.0f} | "
+            f"{d['discount']:.1%} | "
+            f"{d['quantity']}"
+        )
+
+    report.append("")
+    report.append("LINKS")
+
+    for idx, d in enumerate(
         deals[:TOP_RESULTS],
         start=1
     ):
 
-        report += (
-            f"{idx}. {deal['name']}\n"
-            f"Version: {deal['version']}\n"
-            f"Price: €{deal['price']:.2f}\n"
-            f"Reference: €{deal['reference']:.2f}\n"
-            f"Savings: €{deal['savings']:.2f}\n"
-            f"Discount: {deal['discount']:.2%}\n"
-            f"Listings: {deal['quantity']}\n\n"
-            f"Item Page:\n{deal['item_page']}\n\n"
-            f"Market Page:\n{deal['market_page']}\n\n"
+        report.append(
+            f"{idx}. {d['name']}"
         )
 
-    if drops:
+        report.append(
+            d["link"]
+        )
 
-        report += "\n🔥 PRICE DROPS\n\n"
+        report.append("")
+
+    if drops:
 
         drops.sort(
             key=lambda x: x["drop_eur"],
             reverse=True
         )
 
-        for drop in drops[:10]:
+        report.append("")
+        report.append(
+            "🔥 PRICE DROPS"
+        )
 
-            report += (
-                f"{drop['name']}\n"
-                f"Version: {drop['version']}\n"
-                f"Old: €{drop['old_price']:.2f}\n"
-                f"New: €{drop['new_price']:.2f}\n"
-                f"Drop: €{drop['drop_eur']:.2f}\n"
-                f"Drop %: {drop['drop_pct']:.2%}\n\n"
+        report.append("")
+
+        report.append(
+            "Knife | Old | New | Drop € | Drop %"
+        )
+
+        report.append(
+            "-" * 70
+        )
+
+        for d in drops[:10]:
+
+            report.append(
+                f"{d['name'][:25]} | "
+                f"€{d['old_price']:.0f} | "
+                f"€{d['new_price']:.0f} | "
+                f"€{d['drop_eur']:.0f} | "
+                f"{d['drop_pct']:.1%}"
             )
 
-    print("EMAIL LENGTH:", len(report))
+        report.append("")
+        report.append("PRICE DROP LINKS")
 
-    send_email(report)
+        for d in drops[:10]:
+
+            report.append(
+                f"{d['name']}"
+            )
+
+            report.append(
+                d["link"]
+            )
+
+            report.append("")
+
+    email_text = "\n".join(report)
+
+    print(
+        "EMAIL LENGTH:",
+        len(email_text)
+    )
+
+    send_email(
+        email_text
+    )
 
 
 if __name__ == "__main__":
