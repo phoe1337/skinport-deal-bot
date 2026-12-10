@@ -103,9 +103,12 @@ def fetch_sales_history(names):
             item.get("version")
         )
 
-        history[
-            item["market_hash_name"]
-        ] = item
+        key = (
+    f"{item['market_hash_name']}|"
+    f"{item.get('version')}"
+)
+
+history[key] = item
 
     return history
 
@@ -307,9 +310,14 @@ def scan():
 
     for idx, d in enumerate(top_deals):
 
-        history_data = sales_history.get(
-            d["name"]
-        )
+        history_key = (
+    f"{d['name']}|"
+    f"{None if d['version'] == 'Std' else d['version']}"
+)
+
+history_data = sales_history.get(
+    history_key
+)
 
         print(
             "LOOKUP:",
