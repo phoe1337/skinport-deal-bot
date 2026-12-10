@@ -36,7 +36,6 @@ def load_history():
             return json.load(f)
 
     except Exception:
-
         return {}
 
 
@@ -74,6 +73,37 @@ def fetch_market():
     return response.json()
 
 
+def fetch_sales_history(names):
+
+    if not names:
+        return {}
+
+    response = requests.get(
+        "https://api.skinport.com/v1/sales/history",
+        params={
+            "app_id": 730,
+            "currency": "EUR",
+            "market_hash_name": ",".join(names)
+        },
+        headers={
+            "Accept-Encoding": "br"
+        },
+        timeout=30
+    )
+
+    response.raise_for_status()
+
+    history = {}
+
+    for item in response.json():
+
+        history[
+            item["market_hash_name"]
+        ] = item
+
+    return history
+
+
 def finish_match(name):
 
     return any(
@@ -100,6 +130,7 @@ def scan():
 
     deals = []
     drops = []
+
     current_state = {}
 
     for item in market:
@@ -202,9 +233,7 @@ def scan():
         if price >= old_price:
             continue
 
-        drop_eur = (
-            old_price - price
-        )
+        drop_eur = old_price - price
 
         drop_pct = calculate_price_drop(
             old_price,
@@ -239,6 +268,17 @@ def scan():
         reverse=True
     )
 
+    top_deals = deals[:TOP_RESULTS]
+
+    top_names = [
+        d["name"]
+        for d in top_deals
+    ]
+
+    sales_history = fetch_sales_history(
+        top_names
+    )
+
     report = []
 
     report.append(
@@ -264,8 +304,36 @@ def scan():
     ]
 
     for idx, d in enumerate(
-        deals[:TOP_RESULTS]
+        top_deals
     ):
+
+        history_data = sales_history.get(
+            d["name"]
+        )
+
+        avg_7d = None
+        avg_30d = None
+        volume_30d = None
+
+        if history_data:
+
+            avg_7d = (
+                history_data
+                .get("last_7_days", {})
+                .get("avg")
+            )
+
+            avg_30d = (
+                history_data
+                .get("last_30_days", {})
+                .get("avg")
+            )
+
+            volume_30d = (
+                history_data
+                .get("last_30_days", {})
+                .get("volume")
+            )
 
         badge = (
             medals[idx]
@@ -284,21 +352,42 @@ def scan():
         report.append("")
 
         report.append(
-            f"€{d['price']:.0f}  |  Ref €{d['reference']:.0f}"
+            f"Current €{d['price']:.0f}"
         )
 
         report.append(
-            f"Save €{d['savings']:.0f} ({d['discount']:.1%})"
+            f"Reference €{d['reference']:.0f}"
+        )
+
+        if avg_7d:
+            report.append(
+                f"7d Avg €{avg_7d:.0f}"
+            )
+
+        if avg_30d:
+            report.append(
+                f"30d Avg €{avg_30d:.0f}"
+            )
+
+        report.append("")
+
+        report.append(
+            f"Save vs Ref €{d['savings']:.0f} ({d['discount']:.1%})"
         )
 
         report.append(
             f"Qty: {d['quantity']}"
         )
 
+        if volume_30d:
+            report.append(
+                f"30d Sales: {volume_30d}"
+            )
+
         report.append("")
 
         report.append(
-            f"Market:"
+            "Market:"
         )
 
         report.append(
