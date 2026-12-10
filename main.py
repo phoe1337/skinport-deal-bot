@@ -315,26 +315,37 @@ def scan():
         avg_30d = None
         volume_30d = None
 
-        if history_data:
+       if history_data:
 
-            avg_7d = (
-                history_data
-                .get("last_7_days", {})
-                .get("avg")
-            )
+    avg_7d = (
+        history_data
+        .get("last_7_days", {})
+        .get("avg")
+    )
 
-            avg_30d = (
-                history_data
-                .get("last_30_days", {})
-                .get("avg")
-            )
+    avg_30d = (
+        history_data
+        .get("last_30_days", {})
+        .get("avg")
+    )
 
-            volume_30d = (
-                history_data
-                .get("last_30_days", {})
-                .get("volume")
-            )
+    volume_30d = (
+        history_data
+        .get("last_30_days", {})
+        .get("volume")
+    )
 
+    # Hibás Doppler verzió-párosítás kiszűrése
+
+    if avg_30d:
+
+        ratio = avg_30d / d["price"]
+
+        if ratio > 2 or ratio < 0.5:
+
+            avg_7d = None
+            avg_30d = None
+            volume_30d = None
         badge = (
             medals[idx]
             if idx < 3
@@ -359,15 +370,23 @@ def scan():
             f"Reference €{d['reference']:.0f}"
         )
 
-        if avg_7d:
-            report.append(
-                f"7d Avg €{avg_7d:.0f}"
-            )
+      if avg_7d:
+    report.append(
+        f"7d Avg €{avg_7d:.0f}"
+    )
+else:
+    report.append(
+        "7d Avg N/A"
+    )
 
-        if avg_30d:
-            report.append(
-                f"30d Avg €{avg_30d:.0f}"
-            )
+if avg_30d:
+    report.append(
+        f"30d Avg €{avg_30d:.0f}"
+    )
+else:
+    report.append(
+        "30d Avg N/A"
+    )
 
         report.append("")
 
@@ -380,9 +399,13 @@ def scan():
         )
 
         if volume_30d:
-            report.append(
-                f"30d Sales: {volume_30d}"
-            )
+    report.append(
+        f"30d Sales: {volume_30d}"
+    )
+else:
+    report.append(
+        "30d Sales: N/A"
+    )
 
         report.append("")
 
