@@ -3,9 +3,11 @@ import os
 import requests
 
 from notifier import send_email
+
 from analyzer import (
     calculate_discount,
-    calculate_price_drop
+    calculate_price_drop,
+    shorten_version
 )
 
 from config import (
@@ -34,6 +36,7 @@ def load_history():
             return json.load(f)
 
     except Exception:
+
         return {}
 
 
@@ -95,10 +98,9 @@ def scan():
 
     market = fetch_market()
 
-    current_state = {}
-
     deals = []
     drops = []
+    current_state = {}
 
     for item in market:
 
@@ -142,24 +144,34 @@ def scan():
         if price > MAX_PRICE_EUR:
             continue
 
-        version = item.get("version")
+        version = shorten_version(
+            item.get("version")
+        )
+
         quantity = item.get("quantity")
 
-        market_page = item.get("market_page")
+        market_page = item.get(
+            "market_page"
+        )
 
         discount = calculate_discount(
             price,
             reference
         )
 
-        savings = reference - price
-
-        score = (
-            discount * 100
-            + savings / 100
+        savings = (
+            reference - price
         )
 
-        key = f"{name}|{version}"
+        score = (
+            discount * 200
+            +
+            savings / 100
+        )
+
+        key = (
+            f"{name}|{version}"
+        )
 
         current_state[key] = {
             "price": price,
@@ -172,8 +184,8 @@ def scan():
                 "version": version,
                 "price": price,
                 "reference": reference,
-                "savings": savings,
                 "discount": discount,
+                "savings": savings,
                 "quantity": quantity,
                 "link": market_page,
                 "score": score
@@ -190,7 +202,9 @@ def scan():
         if price >= old_price:
             continue
 
-        drop_eur = old_price - price
+        drop_eur = (
+            old_price - price
+        )
 
         drop_pct = calculate_price_drop(
             old_price,
@@ -216,7 +230,9 @@ def scan():
             }
         )
 
-    save_history(current_state)
+    save_history(
+        current_state
+    )
 
     deals.sort(
         key=lambda x: x["score"],
@@ -230,43 +246,69 @@ def scan():
     )
 
     report.append(
-        "TOP DEALS\n"
+        f"Scanned deals: {len(deals)}"
     )
-
-    report.append(
-        "Knife | Ver | Price | Ref | Save | Disc | Qty"
-    )
-
-    report.append(
-        "-" * 70
-    )
-
-    for d in deals[:TOP_RESULTS]:
-
-        report.append(
-            f"{d['name'][:25]} | "
-            f"{str(d['version'])[:8]} | "
-            f"€{d['price']:.0f} | "
-            f"€{d['reference']:.0f} | "
-            f"€{d['savings']:.0f} | "
-            f"{d['discount']:.1%} | "
-            f"{d['quantity']}"
-        )
 
     report.append("")
-    report.append("LINKS")
+
+    report.append(
+        "🔥 TOP DEALS"
+    )
+
+    report.append("")
+
+    medals = [
+        "🥇",
+        "🥈",
+        "🥉"
+    ]
 
     for idx, d in enumerate(
-        deals[:TOP_RESULTS],
-        start=1
+        deals[:TOP_RESULTS]
     ):
 
+        badge = (
+            medals[idx]
+            if idx < 3
+            else f"#{idx+1}"
+        )
+
         report.append(
-            f"{idx}. {d['name']}"
+            f"{badge} {d['name']}"
+        )
+
+        report.append(
+            f"({d['version']})"
+        )
+
+        report.append("")
+
+        report.append(
+            f"€{d['price']:.0f}  |  Ref €{d['reference']:.0f}"
+        )
+
+        report.append(
+            f"Save €{d['savings']:.0f} ({d['discount']:.1%})"
+        )
+
+        report.append(
+            f"Qty: {d['quantity']}"
+        )
+
+        report.append("")
+
+        report.append(
+            f"Market:"
         )
 
         report.append(
             d["link"]
+        )
+
+        report.append("")
+
+        report.append(
+            "────────────────────"
         )
 
         report.append("")
@@ -279,32 +321,8 @@ def scan():
         )
 
         report.append("")
-        report.append(
-            "🔥 PRICE DROPS"
-        )
-
+        report.append("📉 PRICE DROPS")
         report.append("")
-
-        report.append(
-            "Knife | Old | New | Drop € | Drop %"
-        )
-
-        report.append(
-            "-" * 70
-        )
-
-        for d in drops[:10]:
-
-            report.append(
-                f"{d['name'][:25]} | "
-                f"€{d['old_price']:.0f} | "
-                f"€{d['new_price']:.0f} | "
-                f"€{d['drop_eur']:.0f} | "
-                f"{d['drop_pct']:.1%}"
-            )
-
-        report.append("")
-        report.append("PRICE DROP LINKS")
 
         for d in drops[:10]:
 
@@ -313,20 +331,35 @@ def scan():
             )
 
             report.append(
+                f"({d['version']})"
+            )
+
+            report.append("")
+
+            report.append(
+                f"€{d['old_price']:.0f} → €{d['new_price']:.0f}"
+            )
+
+            report.append(
+                f"▼ €{d['drop_eur']:.0f} ({d['drop_pct']:.1%})"
+            )
+
+            report.append("")
+
+            report.append(
                 d["link"]
             )
 
             report.append("")
 
-    email_text = "\n".join(report)
+            report.append(
+                "────────────────────"
+            )
 
-    print(
-        "EMAIL LENGTH:",
-        len(email_text)
-    )
+            report.append("")
 
     send_email(
-        email_text
+        "\n".join(report)
     )
 
 
