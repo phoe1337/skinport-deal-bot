@@ -1,10 +1,10 @@
-def calculate_discount(price, reference_price):
+def calculate_discount(
+    price,
+    reference_price
+):
 
-    if not price or not reference_price:
-        return None
-
-    if reference_price <= 0:
-        return None
+    if not reference_price:
+        return 0
 
     return (
         reference_price - price
@@ -16,8 +16,8 @@ def calculate_price_drop(
     new_price
 ):
 
-    if old_price <= 0:
-        return None
+    if not old_price:
+        return 0
 
     return (
         old_price - new_price
