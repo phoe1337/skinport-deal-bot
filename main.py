@@ -97,18 +97,12 @@ def fetch_sales_history(names):
 
     for item in response.json():
 
-        print(
-            "SALES HISTORY RETURNED:",
-            item["market_hash_name"],
-            item.get("version")
-        )
+        # csak a normál aggregált rekordot használjuk
+        if item.get("version") is None:
 
-        key = (
-    f"{item['market_hash_name']}|"
-    f"{item.get('version')}"
-)
-
-history[key] = item
+            history[
+                item["market_hash_name"]
+            ] = item
 
     return history
 
@@ -199,12 +193,13 @@ def scan():
             reference
         )
 
-        savings = reference - price
+        savings = (
+            reference - price
+        )
 
         score = (
             discount * 200
-            +
-            savings / 100
+            + savings / 100
         )
 
         key = (
@@ -240,7 +235,9 @@ def scan():
         if price >= old_price:
             continue
 
-        drop_eur = old_price - price
+        drop_eur = (
+            old_price - price
+        )
 
         drop_pct = calculate_price_drop(
             old_price,
@@ -287,11 +284,17 @@ def scan():
     report = []
 
     report.append(
-        "📊 SKINPORT KNIFE REPORT\n"
+        "📊 SKINPORT KNIFE REPORT"
+    )
+
+    report.append("")
+
+    report.append(
+        f"Qualified Deals: {len(deals)}"
     )
 
     report.append(
-        f"Scanned deals: {len(deals)}"
+        f"Price Drops: {len(drops)}"
     )
 
     report.append("")
@@ -308,20 +311,10 @@ def scan():
         "🥉"
     ]
 
-    for idx, d in enumerate(top_deals):
+    for idx, deal in enumerate(top_deals):
 
-        history_key = (
-    f"{d['name']}|"
-    f"{None if d['version'] == 'Std' else d['version']}"
-)
-
-history_data = sales_history.get(
-    history_key
-)
-
-        print(
-            "LOOKUP:",
-            d["name"]
+        history_data = sales_history.get(
+            deal["name"]
         )
 
         avg_7d = None
@@ -329,11 +322,6 @@ history_data = sales_history.get(
         volume_30d = None
 
         if history_data:
-
-            print(
-                "FOUND HISTORY:",
-                d["name"]
-            )
 
             avg_7d = (
                 history_data
@@ -353,39 +341,28 @@ history_data = sales_history.get(
                 .get("volume")
             )
 
-            print("AVG7:", avg_7d)
-            print("AVG30:", avg_30d)
-            print("VOL30:", volume_30d)
-
-        else:
-
-            print(
-                "NO SALES HISTORY:",
-                d["name"]
-            )
-
         badge = (
             medals[idx]
             if idx < 3
-            else f"#{idx+1}"
+            else f"#{idx + 1}"
         )
 
         report.append(
-            f"{badge} {d['name']}"
+            f"{badge} {deal['name']}"
         )
 
         report.append(
-            f"({d['version']})"
+            f"({deal['version']})"
         )
 
         report.append("")
 
         report.append(
-            f"Current €{d['price']:.0f}"
+            f"Current €{deal['price']:.0f}"
         )
 
         report.append(
-            f"Reference €{d['reference']:.0f}"
+            f"Reference €{deal['reference']:.0f}"
         )
 
         report.append(
@@ -403,11 +380,11 @@ history_data = sales_history.get(
         report.append("")
 
         report.append(
-            f"Save vs Ref €{d['savings']:.0f} ({d['discount']:.1%})"
+            f"Save vs Ref €{deal['savings']:.0f} ({deal['discount']:.1%})"
         )
 
         report.append(
-            f"Qty: {d['quantity']}"
+            f"Qty: {deal['quantity']}"
         )
 
         report.append(
@@ -418,10 +395,12 @@ history_data = sales_history.get(
 
         report.append("")
 
-        report.append("Market:")
+        report.append(
+            "Market:"
+        )
 
         report.append(
-            d["link"]
+            deal["link"]
         )
 
         report.append("")
@@ -439,34 +418,40 @@ history_data = sales_history.get(
             reverse=True
         )
 
-        report.append("")
-        report.append("📉 PRICE DROPS")
+        report.append(
+            "📉 PRICE DROPS"
+        )
+
         report.append("")
 
-        for d in drops[:10]:
+        for drop in drops[:10]:
 
             report.append(
-                f"{d['name']}"
+                f"{drop['name']}"
             )
 
             report.append(
-                f"({d['version']})"
+                f"({drop['version']})"
             )
 
             report.append("")
 
             report.append(
-                f"€{d['old_price']:.0f} → €{d['new_price']:.0f}"
+                f"€{drop['old_price']:.0f} → €{drop['new_price']:.0f}"
             )
 
             report.append(
-                f"▼ €{d['drop_eur']:.0f} ({d['drop_pct']:.1%})"
+                f"▼ €{drop['drop_eur']:.0f} ({drop['drop_pct']:.1%})"
             )
 
             report.append("")
 
             report.append(
-                d["link"]
+                "Market:"
+            )
+
+            report.append(
+                drop["link"]
             )
 
             report.append("")
