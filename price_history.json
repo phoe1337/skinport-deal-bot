@@ -1,24 +1,4 @@
 {
-  "\u2605 Survival Knife | Crimson Web (Well-Worn)|Std": {
-    "price": 82.83,
-    "market_page": "https://skinport.com/market/knife/survival-knife?item=Crimson%20Web"
-  },
-  "\u2605 Survival Knife | Crimson Web (Minimal Wear)|Std": {
-    "price": 99.99,
-    "market_page": "https://skinport.com/market/knife/survival-knife?item=Crimson%20Web"
-  },
-  "\u2605 Survival Knife | Crimson Web (Field-Tested)|Std": {
-    "price": 66.99,
-    "market_page": "https://skinport.com/market/knife/survival-knife?item=Crimson%20Web"
-  },
-  "\u2605 Survival Knife | Crimson Web (Factory New)|Std": {
-    "price": 400,
-    "market_page": "https://skinport.com/market/knife/survival-knife?item=Crimson%20Web"
-  },
-  "\u2605 Survival Knife | Crimson Web (Battle-Scarred)|Std": {
-    "price": 100.99,
-    "market_page": "https://skinport.com/market/knife/survival-knife?item=Crimson%20Web"
-  },
   "\u2605 Stiletto Knife | Slaughter (Minimal Wear)|Std": {
     "price": 232.09,
     "market_page": "https://skinport.com/market/knife/stiletto-knife?item=Slaughter"
@@ -468,7 +448,7 @@
     "market_page": "https://skinport.com/market/knife/karambit?item=Slaughter"
   },
   "\u2605 Karambit | Marble Fade (Factory New)|Std": {
-    "price": 700,
+    "price": 686.48,
     "market_page": "https://skinport.com/market/knife/karambit?item=Marble%20Fade"
   },
   "\u2605 Karambit | Doppler (Factory New)|P4": {
@@ -974,6 +954,26 @@
   "\u2605 Bayonet | Crimson Web (Battle-Scarred)|Std": {
     "price": 195,
     "market_page": "https://skinport.com/market/knife/bayonet?item=Crimson%20Web"
+  },
+  "\u2605 Survival Knife | Crimson Web (Battle-Scarred)|Std": {
+    "price": 100.99,
+    "market_page": "https://skinport.com/market/knife/survival-knife?item=Crimson%20Web"
+  },
+  "\u2605 Survival Knife | Crimson Web (Factory New)|Std": {
+    "price": 400,
+    "market_page": "https://skinport.com/market/knife/survival-knife?item=Crimson%20Web"
+  },
+  "\u2605 Survival Knife | Crimson Web (Field-Tested)|Std": {
+    "price": 66.99,
+    "market_page": "https://skinport.com/market/knife/survival-knife?item=Crimson%20Web"
+  },
+  "\u2605 Survival Knife | Crimson Web (Minimal Wear)|Std": {
+    "price": 99.99,
+    "market_page": "https://skinport.com/market/knife/survival-knife?item=Crimson%20Web"
+  },
+  "\u2605 Survival Knife | Crimson Web (Well-Worn)|Std": {
+    "price": 82.83,
+    "market_page": "https://skinport.com/market/knife/survival-knife?item=Crimson%20Web"
   },
   "\u2605 Survival Knife | Doppler (Factory New)|P1": {
     "price": 125,
