@@ -1,26 +1,46 @@
 {
+  "\u2605 Survival Knife | Crimson Web (Well-Worn)|Std": {
+    "price": 82.83,
+    "market_page": "https://skinport.com/market/knife/survival-knife?item=Crimson%20Web"
+  },
+  "\u2605 Survival Knife | Crimson Web (Minimal Wear)|Std": {
+    "price": 99.99,
+    "market_page": "https://skinport.com/market/knife/survival-knife?item=Crimson%20Web"
+  },
+  "\u2605 Survival Knife | Crimson Web (Field-Tested)|Std": {
+    "price": 66.99,
+    "market_page": "https://skinport.com/market/knife/survival-knife?item=Crimson%20Web"
+  },
+  "\u2605 Survival Knife | Crimson Web (Factory New)|Std": {
+    "price": 400,
+    "market_page": "https://skinport.com/market/knife/survival-knife?item=Crimson%20Web"
+  },
+  "\u2605 Survival Knife | Crimson Web (Battle-Scarred)|Std": {
+    "price": 100.99,
+    "market_page": "https://skinport.com/market/knife/survival-knife?item=Crimson%20Web"
+  },
   "\u2605 Stiletto Knife | Slaughter (Minimal Wear)|Std": {
-    "price": 233.13,
+    "price": 232.09,
     "market_page": "https://skinport.com/market/knife/stiletto-knife?item=Slaughter"
   },
   "\u2605 Stiletto Knife | Slaughter (Field-Tested)|Std": {
-    "price": 271.9,
+    "price": 270.54,
     "market_page": "https://skinport.com/market/knife/stiletto-knife?item=Slaughter"
   },
   "\u2605 Stiletto Knife | Slaughter (Factory New)|Std": {
-    "price": 274,
+    "price": 286.21,
     "market_page": "https://skinport.com/market/knife/stiletto-knife?item=Slaughter"
   },
   "\u2605 Stiletto Knife | Marble Fade (Factory New)|Std": {
-    "price": 198.63,
+    "price": 205.59,
     "market_page": "https://skinport.com/market/knife/stiletto-knife?item=Marble%20Fade"
   },
   "\u2605 Stiletto Knife | Doppler (Factory New)|Sapphire": {
-    "price": 700.38,
+    "price": 702.3,
     "market_page": "https://skinport.com/market/knife/stiletto-knife?item=Doppler&phase=6"
   },
   "\u2605 Stiletto Knife | Doppler (Factory New)|P4": {
-    "price": 366.65,
+    "price": 365.37,
     "market_page": "https://skinport.com/market/knife/stiletto-knife?item=Doppler&phase=5"
   },
   "\u2605 Stiletto Knife | Doppler (Factory New)|P3": {
@@ -32,7 +52,7 @@
     "market_page": "https://skinport.com/market/knife/stiletto-knife?item=Doppler&phase=3"
   },
   "\u2605 Stiletto Knife | Doppler (Factory New)|P1": {
-    "price": 381.99,
+    "price": 375.99,
     "market_page": "https://skinport.com/market/knife/stiletto-knife?item=Doppler&phase=2"
   },
   "\u2605 Stiletto Knife | Crimson Web (Minimal Wear)|Std": {
@@ -40,7 +60,7 @@
     "market_page": "https://skinport.com/market/knife/stiletto-knife?item=Crimson%20Web"
   },
   "\u2605 Stiletto Knife | Crimson Web (Field-Tested)|Std": {
-    "price": 198.63,
+    "price": 198.66,
     "market_page": "https://skinport.com/market/knife/stiletto-knife?item=Crimson%20Web"
   },
   "\u2605 Skeleton Knife | Slaughter (Minimal Wear)|Std": {
@@ -48,27 +68,23 @@
     "market_page": "https://skinport.com/market/knife/skeleton-knife?item=Slaughter"
   },
   "\u2605 Skeleton Knife | Slaughter (Field-Tested)|Std": {
-    "price": 302.79,
+    "price": 254.39,
     "market_page": "https://skinport.com/market/knife/skeleton-knife?item=Slaughter"
   },
   "\u2605 Skeleton Knife | Slaughter (Factory New)|Std": {
-    "price": 260.33,
+    "price": 261.04,
     "market_page": "https://skinport.com/market/knife/skeleton-knife?item=Slaughter"
   },
   "\u2605 Skeleton Knife | Marble Fade (Factory New)|Std": {
-    "price": 282.59,
+    "price": 256.94,
     "market_page": "https://skinport.com/market/knife/skeleton-knife?item=Marble%20Fade"
   },
-  "\u2605 Skeleton Knife | Doppler (Factory New)|Sapphire": {
-    "price": 944.05,
-    "market_page": "https://skinport.com/market/knife/skeleton-knife?item=Doppler&phase=6"
-  },
   "\u2605 Skeleton Knife | Doppler (Factory New)|P4": {
-    "price": 436,
+    "price": 436.59,
     "market_page": "https://skinport.com/market/knife/skeleton-knife?item=Doppler&phase=5"
   },
   "\u2605 Skeleton Knife | Doppler (Factory New)|P3": {
-    "price": 403.74,
+    "price": 404.84,
     "market_page": "https://skinport.com/market/knife/skeleton-knife?item=Doppler&phase=4"
   },
   "\u2605 Skeleton Knife | Doppler (Factory New)|P2": {
@@ -88,7 +104,7 @@
     "market_page": "https://skinport.com/market/knife/skeleton-knife?item=Crimson%20Web"
   },
   "\u2605 Skeleton Knife | Crimson Web (Field-Tested)|Std": {
-    "price": 201.02,
+    "price": 200.32,
     "market_page": "https://skinport.com/market/knife/skeleton-knife?item=Crimson%20Web"
   },
   "\u2605 Skeleton Knife | Crimson Web (Battle-Scarred)|Std": {
@@ -96,7 +112,7 @@
     "market_page": "https://skinport.com/market/knife/skeleton-knife?item=Crimson%20Web"
   },
   "\u2605 Shadow Daggers | Slaughter (Minimal Wear)|Std": {
-    "price": 87.42,
+    "price": 87.33,
     "market_page": "https://skinport.com/market/knife/shadow-daggers?item=Slaughter"
   },
   "\u2605 Shadow Daggers | Slaughter (Field-Tested)|Std": {
@@ -104,11 +120,11 @@
     "market_page": "https://skinport.com/market/knife/shadow-daggers?item=Slaughter"
   },
   "\u2605 Shadow Daggers | Slaughter (Factory New)|Std": {
-    "price": 92.99,
+    "price": 89.46,
     "market_page": "https://skinport.com/market/knife/shadow-daggers?item=Slaughter"
   },
   "\u2605 Shadow Daggers | Marble Fade (Factory New)|Std": {
-    "price": 62.98,
+    "price": 64,
     "market_page": "https://skinport.com/market/knife/shadow-daggers?item=Marble%20Fade"
   },
   "\u2605 Shadow Daggers | Gamma Doppler (Factory New)|Emerald": {
@@ -116,11 +132,11 @@
     "market_page": "https://skinport.com/market/knife/shadow-daggers?item=Gamma%20Doppler&phase=9"
   },
   "\u2605 Shadow Daggers | Gamma Doppler (Factory New)|P4": {
-    "price": 67.21,
+    "price": 67.86,
     "market_page": "https://skinport.com/market/knife/shadow-daggers?item=Gamma%20Doppler&phase=5"
   },
   "\u2605 Shadow Daggers | Gamma Doppler (Factory New)|P3": {
-    "price": 74.31,
+    "price": 65.8,
     "market_page": "https://skinport.com/market/knife/shadow-daggers?item=Gamma%20Doppler&phase=4"
   },
   "\u2605 Shadow Daggers | Gamma Doppler (Factory New)|P2": {
@@ -128,7 +144,7 @@
     "market_page": "https://skinport.com/market/knife/shadow-daggers?item=Gamma%20Doppler&phase=3"
   },
   "\u2605 Shadow Daggers | Gamma Doppler (Factory New)|P1": {
-    "price": 74.47,
+    "price": 66.27,
     "market_page": "https://skinport.com/market/knife/shadow-daggers?item=Gamma%20Doppler&phase=2"
   },
   "\u2605 Shadow Daggers | Doppler (Factory New)|Black Pearl": {
@@ -136,19 +152,19 @@
     "market_page": "https://skinport.com/market/knife/shadow-daggers?item=Doppler&phase=8"
   },
   "\u2605 Shadow Daggers | Doppler (Factory New)|Ruby": {
-    "price": 249.57,
+    "price": 247.78,
     "market_page": "https://skinport.com/market/knife/shadow-daggers?item=Doppler&phase=7"
   },
   "\u2605 Shadow Daggers | Doppler (Factory New)|Sapphire": {
-    "price": 179,
+    "price": 150.81,
     "market_page": "https://skinport.com/market/knife/shadow-daggers?item=Doppler&phase=6"
   },
   "\u2605 Shadow Daggers | Doppler (Factory New)|P4": {
-    "price": 109.87,
+    "price": 100,
     "market_page": "https://skinport.com/market/knife/shadow-daggers?item=Doppler&phase=5"
   },
   "\u2605 Shadow Daggers | Doppler (Factory New)|P3": {
-    "price": 94,
+    "price": 93.66,
     "market_page": "https://skinport.com/market/knife/shadow-daggers?item=Doppler&phase=4"
   },
   "\u2605 Shadow Daggers | Doppler (Factory New)|P2": {
@@ -156,11 +172,11 @@
     "market_page": "https://skinport.com/market/knife/shadow-daggers?item=Doppler&phase=3"
   },
   "\u2605 Shadow Daggers | Doppler (Factory New)|P1": {
-    "price": 104,
+    "price": 103.99,
     "market_page": "https://skinport.com/market/knife/shadow-daggers?item=Doppler&phase=2"
   },
   "\u2605 Shadow Daggers | Crimson Web (Well-Worn)|Std": {
-    "price": 54.62,
+    "price": 54.17,
     "market_page": "https://skinport.com/market/knife/shadow-daggers?item=Crimson%20Web"
   },
   "\u2605 Shadow Daggers | Crimson Web (Minimal Wear)|Std": {
@@ -168,11 +184,11 @@
     "market_page": "https://skinport.com/market/knife/shadow-daggers?item=Crimson%20Web"
   },
   "\u2605 Shadow Daggers | Crimson Web (Field-Tested)|Std": {
-    "price": 56.99,
+    "price": 48.99,
     "market_page": "https://skinport.com/market/knife/shadow-daggers?item=Crimson%20Web"
   },
   "\u2605 Paracord Knife | Slaughter (Minimal Wear)|Std": {
-    "price": 86.22,
+    "price": 87.05,
     "market_page": "https://skinport.com/market/knife/paracord-knife?item=Slaughter"
   },
   "\u2605 Paracord Knife | Slaughter (Field-Tested)|Std": {
@@ -180,55 +196,55 @@
     "market_page": "https://skinport.com/market/knife/paracord-knife?item=Slaughter"
   },
   "\u2605 Paracord Knife | Slaughter (Factory New)|Std": {
-    "price": 118.54,
+    "price": 117.99,
     "market_page": "https://skinport.com/market/knife/paracord-knife?item=Slaughter"
   },
   "\u2605 Paracord Knife | Marble Fade (Factory New)|Std": {
-    "price": 87.2,
+    "price": 87.8,
     "market_page": "https://skinport.com/market/knife/paracord-knife?item=Marble%20Fade"
   },
   "\u2605 Paracord Knife | Doppler (Factory New)|Black Pearl": {
-    "price": 467.11,
+    "price": 450.45,
     "market_page": "https://skinport.com/market/knife/paracord-knife?item=Doppler&phase=8"
   },
   "\u2605 Paracord Knife | Doppler (Factory New)|Ruby": {
-    "price": 370,
+    "price": 390.89,
     "market_page": "https://skinport.com/market/knife/paracord-knife?item=Doppler&phase=7"
   },
   "\u2605 Paracord Knife | Doppler (Factory New)|Sapphire": {
-    "price": 259.63,
+    "price": 257.47,
     "market_page": "https://skinport.com/market/knife/paracord-knife?item=Doppler&phase=6"
   },
   "\u2605 Paracord Knife | Doppler (Factory New)|P4": {
-    "price": 133.5,
+    "price": 148.55,
     "market_page": "https://skinport.com/market/knife/paracord-knife?item=Doppler&phase=5"
   },
   "\u2605 Paracord Knife | Doppler (Factory New)|P3": {
-    "price": 155.99,
+    "price": 153.47,
     "market_page": "https://skinport.com/market/knife/paracord-knife?item=Doppler&phase=4"
   },
   "\u2605 Paracord Knife | Doppler (Factory New)|P2": {
-    "price": 195.99,
+    "price": 197.99,
     "market_page": "https://skinport.com/market/knife/paracord-knife?item=Doppler&phase=3"
   },
   "\u2605 Paracord Knife | Doppler (Factory New)|P1": {
-    "price": 147.77,
+    "price": 159.99,
     "market_page": "https://skinport.com/market/knife/paracord-knife?item=Doppler&phase=2"
   },
   "\u2605 Paracord Knife | Crimson Web (Well-Worn)|Std": {
-    "price": 77.78,
+    "price": 77.77,
     "market_page": "https://skinport.com/market/knife/paracord-knife?item=Crimson%20Web"
   },
   "\u2605 Paracord Knife | Crimson Web (Minimal Wear)|Std": {
-    "price": 78.31,
+    "price": 81.59,
     "market_page": "https://skinport.com/market/knife/paracord-knife?item=Crimson%20Web"
   },
   "\u2605 Paracord Knife | Crimson Web (Field-Tested)|Std": {
-    "price": 69.66,
+    "price": 70.34,
     "market_page": "https://skinport.com/market/knife/paracord-knife?item=Crimson%20Web"
   },
   "\u2605 Paracord Knife | Crimson Web (Factory New)|Std": {
-    "price": 817.6,
+    "price": 814.74,
     "market_page": "https://skinport.com/market/knife/paracord-knife?item=Crimson%20Web"
   },
   "\u2605 Paracord Knife | Crimson Web (Battle-Scarred)|Std": {
@@ -236,19 +252,19 @@
     "market_page": "https://skinport.com/market/knife/paracord-knife?item=Crimson%20Web"
   },
   "\u2605 Nomad Knife | Slaughter (Minimal Wear)|Std": {
-    "price": 178.99,
+    "price": 157.56,
     "market_page": "https://skinport.com/market/knife/nomad-knife?item=Slaughter"
   },
   "\u2605 Nomad Knife | Slaughter (Field-Tested)|Std": {
-    "price": 159.35,
+    "price": 221.61,
     "market_page": "https://skinport.com/market/knife/nomad-knife?item=Slaughter"
   },
   "\u2605 Nomad Knife | Slaughter (Factory New)|Std": {
-    "price": 171.67,
+    "price": 172.72,
     "market_page": "https://skinport.com/market/knife/nomad-knife?item=Slaughter"
   },
   "\u2605 Nomad Knife | Marble Fade (Factory New)|Std": {
-    "price": 143.88,
+    "price": 146.67,
     "market_page": "https://skinport.com/market/knife/nomad-knife?item=Marble%20Fade"
   },
   "\u2605 Nomad Knife | Doppler (Factory New)|Black Pearl": {
@@ -260,11 +276,11 @@
     "market_page": "https://skinport.com/market/knife/nomad-knife?item=Doppler&phase=7"
   },
   "\u2605 Nomad Knife | Doppler (Factory New)|Sapphire": {
-    "price": 484.46,
+    "price": 484.54,
     "market_page": "https://skinport.com/market/knife/nomad-knife?item=Doppler&phase=6"
   },
   "\u2605 Nomad Knife | Doppler (Factory New)|P4": {
-    "price": 266.88,
+    "price": 259.59,
     "market_page": "https://skinport.com/market/knife/nomad-knife?item=Doppler&phase=5"
   },
   "\u2605 Nomad Knife | Doppler (Factory New)|P3": {
@@ -272,11 +288,11 @@
     "market_page": "https://skinport.com/market/knife/nomad-knife?item=Doppler&phase=4"
   },
   "\u2605 Nomad Knife | Doppler (Factory New)|P2": {
-    "price": 275.83,
+    "price": 315,
     "market_page": "https://skinport.com/market/knife/nomad-knife?item=Doppler&phase=3"
   },
   "\u2605 Nomad Knife | Doppler (Factory New)|P1": {
-    "price": 247.39,
+    "price": 249.77,
     "market_page": "https://skinport.com/market/knife/nomad-knife?item=Doppler&phase=2"
   },
   "\u2605 Nomad Knife | Crimson Web (Minimal Wear)|Std": {
@@ -284,7 +300,7 @@
     "market_page": "https://skinport.com/market/knife/nomad-knife?item=Crimson%20Web"
   },
   "\u2605 Nomad Knife | Crimson Web (Field-Tested)|Std": {
-    "price": 107.91,
+    "price": 106.29,
     "market_page": "https://skinport.com/market/knife/nomad-knife?item=Crimson%20Web"
   },
   "\u2605 Nomad Knife | Crimson Web (Battle-Scarred)|Std": {
@@ -292,7 +308,7 @@
     "market_page": "https://skinport.com/market/knife/nomad-knife?item=Crimson%20Web"
   },
   "\u2605 Navaja Knife | Slaughter (Minimal Wear)|Std": {
-    "price": 58.24,
+    "price": 57.76,
     "market_page": "https://skinport.com/market/knife/navaja-knife?item=Slaughter"
   },
   "\u2605 Navaja Knife | Slaughter (Field-Tested)|Std": {
@@ -304,7 +320,7 @@
     "market_page": "https://skinport.com/market/knife/navaja-knife?item=Slaughter"
   },
   "\u2605 Navaja Knife | Marble Fade (Factory New)|Std": {
-    "price": 57.46,
+    "price": 56,
     "market_page": "https://skinport.com/market/knife/navaja-knife?item=Marble%20Fade"
   },
   "\u2605 Navaja Knife | Doppler (Factory New)|Black Pearl": {
@@ -312,7 +328,7 @@
     "market_page": "https://skinport.com/market/knife/navaja-knife?item=Doppler&phase=8"
   },
   "\u2605 Navaja Knife | Doppler (Factory New)|Ruby": {
-    "price": 227.52,
+    "price": 229.66,
     "market_page": "https://skinport.com/market/knife/navaja-knife?item=Doppler&phase=7"
   },
   "\u2605 Navaja Knife | Doppler (Factory New)|Sapphire": {
@@ -320,15 +336,15 @@
     "market_page": "https://skinport.com/market/knife/navaja-knife?item=Doppler&phase=6"
   },
   "\u2605 Navaja Knife | Doppler (Factory New)|P4": {
-    "price": 76.13,
+    "price": 87.99,
     "market_page": "https://skinport.com/market/knife/navaja-knife?item=Doppler&phase=5"
   },
   "\u2605 Navaja Knife | Doppler (Factory New)|P3": {
-    "price": 87.49,
+    "price": 88.99,
     "market_page": "https://skinport.com/market/knife/navaja-knife?item=Doppler&phase=4"
   },
   "\u2605 Navaja Knife | Doppler (Factory New)|P2": {
-    "price": 98.04,
+    "price": 98.06,
     "market_page": "https://skinport.com/market/knife/navaja-knife?item=Doppler&phase=3"
   },
   "\u2605 Navaja Knife | Doppler (Factory New)|P1": {
@@ -336,19 +352,19 @@
     "market_page": "https://skinport.com/market/knife/navaja-knife?item=Doppler&phase=2"
   },
   "\u2605 Navaja Knife | Crimson Web (Well-Worn)|Std": {
-    "price": 49.84,
+    "price": 49.42,
     "market_page": "https://skinport.com/market/knife/navaja-knife?item=Crimson%20Web"
   },
   "\u2605 Navaja Knife | Crimson Web (Minimal Wear)|Std": {
-    "price": 61.11,
+    "price": 60.99,
     "market_page": "https://skinport.com/market/knife/navaja-knife?item=Crimson%20Web"
   },
   "\u2605 Navaja Knife | Crimson Web (Field-Tested)|Std": {
-    "price": 52.99,
+    "price": 51.99,
     "market_page": "https://skinport.com/market/knife/navaja-knife?item=Crimson%20Web"
   },
   "\u2605 Navaja Knife | Crimson Web (Battle-Scarred)|Std": {
-    "price": 49.79,
+    "price": 49.37,
     "market_page": "https://skinport.com/market/knife/navaja-knife?item=Crimson%20Web"
   },
   "\u2605 M9 Bayonet | Slaughter (Minimal Wear)|Std": {
@@ -360,11 +376,11 @@
     "market_page": "https://skinport.com/market/knife/m9-bayonet?item=Slaughter"
   },
   "\u2605 M9 Bayonet | Slaughter (Factory New)|Std": {
-    "price": 552.25,
+    "price": 586.2,
     "market_page": "https://skinport.com/market/knife/m9-bayonet?item=Slaughter"
   },
   "\u2605 M9 Bayonet | Marble Fade (Factory New)|Std": {
-    "price": 493.31,
+    "price": 503.14,
     "market_page": "https://skinport.com/market/knife/m9-bayonet?item=Marble%20Fade"
   },
   "\u2605 M9 Bayonet | Gamma Doppler (Factory New)|P4": {
@@ -380,7 +396,7 @@
     "market_page": "https://skinport.com/market/knife/m9-bayonet?item=Gamma%20Doppler&phase=2"
   },
   "\u2605 M9 Bayonet | Doppler (Factory New)|P4": {
-    "price": 775.8,
+    "price": 766.55,
     "market_page": "https://skinport.com/market/knife/m9-bayonet?item=Doppler&phase=5"
   },
   "\u2605 M9 Bayonet | Doppler (Factory New)|P3": {
@@ -392,15 +408,15 @@
     "market_page": "https://skinport.com/market/knife/m9-bayonet?item=Doppler&phase=3"
   },
   "\u2605 M9 Bayonet | Doppler (Factory New)|P1": {
-    "price": 604.96,
+    "price": 630,
     "market_page": "https://skinport.com/market/knife/m9-bayonet?item=Doppler&phase=2"
   },
   "\u2605 M9 Bayonet | Crimson Web (Minimal Wear)|Std": {
-    "price": 650.19,
+    "price": 656.46,
     "market_page": "https://skinport.com/market/knife/m9-bayonet?item=Crimson%20Web"
   },
   "\u2605 M9 Bayonet | Crimson Web (Field-Tested)|Std": {
-    "price": 306.52,
+    "price": 309.48,
     "market_page": "https://skinport.com/market/knife/m9-bayonet?item=Crimson%20Web"
   },
   "\u2605 M9 Bayonet | Crimson Web (Battle-Scarred)|Std": {
@@ -408,7 +424,7 @@
     "market_page": "https://skinport.com/market/knife/m9-bayonet?item=Crimson%20Web"
   },
   "\u2605 Kukri Knife | Slaughter (Minimal Wear)|Std": {
-    "price": 78.88,
+    "price": 86.54,
     "market_page": "https://skinport.com/market/knife/kukri-knife?item=Slaughter"
   },
   "\u2605 Kukri Knife | Slaughter (Field-Tested)|Std": {
@@ -416,51 +432,51 @@
     "market_page": "https://skinport.com/market/knife/kukri-knife?item=Slaughter"
   },
   "\u2605 Kukri Knife | Slaughter (Factory New)|Std": {
-    "price": 97,
+    "price": 101.87,
     "market_page": "https://skinport.com/market/knife/kukri-knife?item=Slaughter"
   },
   "\u2605 Kukri Knife | Crimson Web (Well-Worn)|Std": {
-    "price": 57.82,
+    "price": 80,
     "market_page": "https://skinport.com/market/knife/kukri-knife?item=Crimson%20Web"
   },
   "\u2605 Kukri Knife | Crimson Web (Minimal Wear)|Std": {
-    "price": 71.11,
+    "price": 100,
     "market_page": "https://skinport.com/market/knife/kukri-knife?item=Crimson%20Web"
   },
   "\u2605 Kukri Knife | Crimson Web (Field-Tested)|Std": {
-    "price": 60.77,
+    "price": 63.76,
     "market_page": "https://skinport.com/market/knife/kukri-knife?item=Crimson%20Web"
   },
   "\u2605 Kukri Knife | Crimson Web (Factory New)|Std": {
-    "price": 490.15,
+    "price": 486.08,
     "market_page": "https://skinport.com/market/knife/kukri-knife?item=Crimson%20Web"
   },
   "\u2605 Kukri Knife | Crimson Web (Battle-Scarred)|Std": {
-    "price": 57.68,
+    "price": 58.54,
     "market_page": "https://skinport.com/market/knife/kukri-knife?item=Crimson%20Web"
   },
   "\u2605 Karambit | Slaughter (Minimal Wear)|Std": {
-    "price": 663,
+    "price": 659.36,
     "market_page": "https://skinport.com/market/knife/karambit?item=Slaughter"
   },
   "\u2605 Karambit | Slaughter (Field-Tested)|Std": {
-    "price": 699.57,
+    "price": 696.6,
     "market_page": "https://skinport.com/market/knife/karambit?item=Slaughter"
   },
   "\u2605 Karambit | Slaughter (Factory New)|Std": {
-    "price": 845.25,
+    "price": 853.4,
     "market_page": "https://skinport.com/market/knife/karambit?item=Slaughter"
   },
   "\u2605 Karambit | Marble Fade (Factory New)|Std": {
-    "price": 688.87,
+    "price": 700,
     "market_page": "https://skinport.com/market/knife/karambit?item=Marble%20Fade"
   },
   "\u2605 Karambit | Doppler (Factory New)|P4": {
-    "price": 894.59,
+    "price": 897.04,
     "market_page": "https://skinport.com/market/knife/karambit?item=Doppler&phase=5"
   },
   "\u2605 Karambit | Doppler (Factory New)|P3": {
-    "price": 978.34,
+    "price": 975.93,
     "market_page": "https://skinport.com/market/knife/karambit?item=Doppler&phase=4"
   },
   "\u2605 Karambit | Doppler (Factory New)|P1": {
@@ -468,19 +484,19 @@
     "market_page": "https://skinport.com/market/knife/karambit?item=Doppler&phase=2"
   },
   "\u2605 Karambit | Crimson Web (Minimal Wear)|Std": {
-    "price": 1000,
+    "price": 980,
     "market_page": "https://skinport.com/market/knife/karambit?item=Crimson%20Web"
   },
   "\u2605 Karambit | Crimson Web (Field-Tested)|Std": {
-    "price": 404.05,
+    "price": 407.94,
     "market_page": "https://skinport.com/market/knife/karambit?item=Crimson%20Web"
   },
   "\u2605 Karambit | Crimson Web (Battle-Scarred)|Std": {
-    "price": 451.82,
+    "price": 448.07,
     "market_page": "https://skinport.com/market/knife/karambit?item=Crimson%20Web"
   },
   "\u2605 Huntsman Knife | Slaughter (Minimal Wear)|Std": {
-    "price": 131.02,
+    "price": 163.99,
     "market_page": "https://skinport.com/market/knife/huntsman-knife?item=Slaughter"
   },
   "\u2605 Huntsman Knife | Slaughter (Field-Tested)|Std": {
@@ -492,27 +508,27 @@
     "market_page": "https://skinport.com/market/knife/huntsman-knife?item=Slaughter"
   },
   "\u2605 Huntsman Knife | Marble Fade (Factory New)|Std": {
-    "price": 111.52,
+    "price": 110.49,
     "market_page": "https://skinport.com/market/knife/huntsman-knife?item=Marble%20Fade"
   },
   "\u2605 Huntsman Knife | Gamma Doppler (Factory New)|Emerald": {
-    "price": 407.39,
+    "price": 404,
     "market_page": "https://skinport.com/market/knife/huntsman-knife?item=Gamma%20Doppler&phase=9"
   },
   "\u2605 Huntsman Knife | Gamma Doppler (Factory New)|P4": {
-    "price": 131,
+    "price": 136.27,
     "market_page": "https://skinport.com/market/knife/huntsman-knife?item=Gamma%20Doppler&phase=5"
   },
   "\u2605 Huntsman Knife | Gamma Doppler (Factory New)|P3": {
-    "price": 155.56,
+    "price": 155.54,
     "market_page": "https://skinport.com/market/knife/huntsman-knife?item=Gamma%20Doppler&phase=4"
   },
   "\u2605 Huntsman Knife | Gamma Doppler (Factory New)|P2": {
-    "price": 163.5,
+    "price": 155,
     "market_page": "https://skinport.com/market/knife/huntsman-knife?item=Gamma%20Doppler&phase=3"
   },
   "\u2605 Huntsman Knife | Gamma Doppler (Factory New)|P1": {
-    "price": 140.97,
+    "price": 141.63,
     "market_page": "https://skinport.com/market/knife/huntsman-knife?item=Gamma%20Doppler&phase=2"
   },
   "\u2605 Huntsman Knife | Doppler (Factory New)|Ruby": {
@@ -520,35 +536,35 @@
     "market_page": "https://skinport.com/market/knife/huntsman-knife?item=Doppler&phase=7"
   },
   "\u2605 Huntsman Knife | Doppler (Factory New)|Sapphire": {
-    "price": 427.56,
+    "price": 427.64,
     "market_page": "https://skinport.com/market/knife/huntsman-knife?item=Doppler&phase=6"
   },
   "\u2605 Huntsman Knife | Doppler (Factory New)|P4": {
-    "price": 193.2,
+    "price": 195.06,
     "market_page": "https://skinport.com/market/knife/huntsman-knife?item=Doppler&phase=5"
   },
   "\u2605 Huntsman Knife | Doppler (Factory New)|P3": {
-    "price": 181.01,
+    "price": 215.99,
     "market_page": "https://skinport.com/market/knife/huntsman-knife?item=Doppler&phase=4"
   },
   "\u2605 Huntsman Knife | Doppler (Factory New)|P2": {
-    "price": 250,
+    "price": 232.72,
     "market_page": "https://skinport.com/market/knife/huntsman-knife?item=Doppler&phase=3"
   },
   "\u2605 Huntsman Knife | Doppler (Factory New)|P1": {
-    "price": 202.16,
+    "price": 201.46,
     "market_page": "https://skinport.com/market/knife/huntsman-knife?item=Doppler&phase=2"
   },
   "\u2605 Huntsman Knife | Crimson Web (Minimal Wear)|Std": {
-    "price": 191.25,
+    "price": 189.99,
     "market_page": "https://skinport.com/market/knife/huntsman-knife?item=Crimson%20Web"
   },
   "\u2605 Huntsman Knife | Crimson Web (Field-Tested)|Std": {
-    "price": 89,
+    "price": 85,
     "market_page": "https://skinport.com/market/knife/huntsman-knife?item=Crimson%20Web"
   },
   "\u2605 Gut Knife | Slaughter (Minimal Wear)|Std": {
-    "price": 73.5,
+    "price": 72.5,
     "market_page": "https://skinport.com/market/knife/gut-knife?item=Slaughter"
   },
   "\u2605 Gut Knife | Slaughter (Field-Tested)|Std": {
@@ -556,7 +572,7 @@
     "market_page": "https://skinport.com/market/knife/gut-knife?item=Slaughter"
   },
   "\u2605 Gut Knife | Slaughter (Factory New)|Std": {
-    "price": 87.53,
+    "price": 86.8,
     "market_page": "https://skinport.com/market/knife/gut-knife?item=Slaughter"
   },
   "\u2605 Gut Knife | Marble Fade (Factory New)|Std": {
@@ -564,23 +580,23 @@
     "market_page": "https://skinport.com/market/knife/gut-knife?item=Marble%20Fade"
   },
   "\u2605 Gut Knife | Gamma Doppler (Factory New)|Emerald": {
-    "price": 290.46,
+    "price": 289.26,
     "market_page": "https://skinport.com/market/knife/gut-knife?item=Gamma%20Doppler&phase=9"
   },
   "\u2605 Gut Knife | Gamma Doppler (Factory New)|P4": {
-    "price": 128.14,
+    "price": 124.99,
     "market_page": "https://skinport.com/market/knife/gut-knife?item=Gamma%20Doppler&phase=5"
   },
   "\u2605 Gut Knife | Gamma Doppler (Factory New)|P3": {
-    "price": 125,
+    "price": 118.99,
     "market_page": "https://skinport.com/market/knife/gut-knife?item=Gamma%20Doppler&phase=4"
   },
   "\u2605 Gut Knife | Gamma Doppler (Factory New)|P2": {
-    "price": 130.9,
+    "price": 131.99,
     "market_page": "https://skinport.com/market/knife/gut-knife?item=Gamma%20Doppler&phase=3"
   },
   "\u2605 Gut Knife | Gamma Doppler (Factory New)|P1": {
-    "price": 120.99,
+    "price": 118.99,
     "market_page": "https://skinport.com/market/knife/gut-knife?item=Gamma%20Doppler&phase=2"
   },
   "\u2605 Gut Knife | Doppler (Factory New)|Black Pearl": {
@@ -588,31 +604,31 @@
     "market_page": "https://skinport.com/market/knife/gut-knife?item=Doppler&phase=8"
   },
   "\u2605 Gut Knife | Doppler (Factory New)|Ruby": {
-    "price": 367.01,
+    "price": 350.58,
     "market_page": "https://skinport.com/market/knife/gut-knife?item=Doppler&phase=7"
   },
   "\u2605 Gut Knife | Doppler (Factory New)|Sapphire": {
-    "price": 212.38,
+    "price": 211.64,
     "market_page": "https://skinport.com/market/knife/gut-knife?item=Doppler&phase=6"
   },
   "\u2605 Gut Knife | Doppler (Factory New)|P4": {
-    "price": 82.27,
+    "price": 83.11,
     "market_page": "https://skinport.com/market/knife/gut-knife?item=Doppler&phase=5"
   },
   "\u2605 Gut Knife | Doppler (Factory New)|P3": {
-    "price": 80.8,
+    "price": 97.61,
     "market_page": "https://skinport.com/market/knife/gut-knife?item=Doppler&phase=4"
   },
   "\u2605 Gut Knife | Doppler (Factory New)|P2": {
-    "price": 98.97,
+    "price": 115,
     "market_page": "https://skinport.com/market/knife/gut-knife?item=Doppler&phase=3"
   },
   "\u2605 Gut Knife | Doppler (Factory New)|P1": {
-    "price": 84.71,
+    "price": 83.48,
     "market_page": "https://skinport.com/market/knife/gut-knife?item=Doppler&phase=2"
   },
   "\u2605 Gut Knife | Crimson Web (Minimal Wear)|Std": {
-    "price": 84.96,
+    "price": 84.98,
     "market_page": "https://skinport.com/market/knife/gut-knife?item=Crimson%20Web"
   },
   "\u2605 Gut Knife | Crimson Web (Field-Tested)|Std": {
@@ -624,11 +640,11 @@
     "market_page": "https://skinport.com/market/knife/gut-knife?item=Crimson%20Web"
   },
   "\u2605 Flip Knife | Slaughter (Minimal Wear)|Std": {
-    "price": 193.78,
+    "price": 187.76,
     "market_page": "https://skinport.com/market/knife/flip-knife?item=Slaughter"
   },
   "\u2605 Flip Knife | Slaughter (Field-Tested)|Std": {
-    "price": 204.35,
+    "price": 206.32,
     "market_page": "https://skinport.com/market/knife/flip-knife?item=Slaughter"
   },
   "\u2605 Flip Knife | Slaughter (Factory New)|Std": {
@@ -636,7 +652,7 @@
     "market_page": "https://skinport.com/market/knife/flip-knife?item=Slaughter"
   },
   "\u2605 Flip Knife | Marble Fade (Factory New)|Std": {
-    "price": 175.22,
+    "price": 166.23,
     "market_page": "https://skinport.com/market/knife/flip-knife?item=Marble%20Fade"
   },
   "\u2605 Flip Knife | Gamma Doppler (Factory New)|Emerald": {
@@ -656,11 +672,11 @@
     "market_page": "https://skinport.com/market/knife/flip-knife?item=Gamma%20Doppler&phase=3"
   },
   "\u2605 Flip Knife | Gamma Doppler (Factory New)|P1": {
-    "price": 357.78,
+    "price": 307.99,
     "market_page": "https://skinport.com/market/knife/flip-knife?item=Gamma%20Doppler&phase=2"
   },
   "\u2605 Flip Knife | Doppler (Factory New)|Sapphire": {
-    "price": 683.88,
+    "price": 680.98,
     "market_page": "https://skinport.com/market/knife/flip-knife?item=Doppler&phase=6"
   },
   "\u2605 Flip Knife | Doppler (Factory New)|P4": {
@@ -680,27 +696,23 @@
     "market_page": "https://skinport.com/market/knife/flip-knife?item=Doppler&phase=2"
   },
   "\u2605 Flip Knife | Crimson Web (Well-Worn)|Std": {
-    "price": 200.45,
+    "price": 202.39,
     "market_page": "https://skinport.com/market/knife/flip-knife?item=Crimson%20Web"
   },
   "\u2605 Flip Knife | Crimson Web (Minimal Wear)|Std": {
-    "price": 247.08,
+    "price": 247.13,
     "market_page": "https://skinport.com/market/knife/flip-knife?item=Crimson%20Web"
   },
   "\u2605 Flip Knife | Crimson Web (Field-Tested)|Std": {
     "price": 124.68,
     "market_page": "https://skinport.com/market/knife/flip-knife?item=Crimson%20Web"
   },
-  "\u2605 Flip Knife | Crimson Web (Battle-Scarred)|Std": {
-    "price": 150,
-    "market_page": "https://skinport.com/market/knife/flip-knife?item=Crimson%20Web"
-  },
   "\u2605 Falchion Knife | Slaughter (Minimal Wear)|Std": {
-    "price": 129.09,
+    "price": 128.01,
     "market_page": "https://skinport.com/market/knife/falchion-knife?item=Slaughter"
   },
   "\u2605 Falchion Knife | Slaughter (Field-Tested)|Std": {
-    "price": 164.05,
+    "price": 164.08,
     "market_page": "https://skinport.com/market/knife/falchion-knife?item=Slaughter"
   },
   "\u2605 Falchion Knife | Slaughter (Factory New)|Std": {
@@ -708,7 +720,7 @@
     "market_page": "https://skinport.com/market/knife/falchion-knife?item=Slaughter"
   },
   "\u2605 Falchion Knife | Marble Fade (Factory New)|Std": {
-    "price": 116.7,
+    "price": 134.53,
     "market_page": "https://skinport.com/market/knife/falchion-knife?item=Marble%20Fade"
   },
   "\u2605 Falchion Knife | Gamma Doppler (Factory New)|Emerald": {
@@ -716,7 +728,7 @@
     "market_page": "https://skinport.com/market/knife/falchion-knife?item=Gamma%20Doppler&phase=9"
   },
   "\u2605 Falchion Knife | Gamma Doppler (Factory New)|P4": {
-    "price": 133.24,
+    "price": 136.64,
     "market_page": "https://skinport.com/market/knife/falchion-knife?item=Gamma%20Doppler&phase=5"
   },
   "\u2605 Falchion Knife | Gamma Doppler (Factory New)|P3": {
@@ -724,11 +736,11 @@
     "market_page": "https://skinport.com/market/knife/falchion-knife?item=Gamma%20Doppler&phase=4"
   },
   "\u2605 Falchion Knife | Gamma Doppler (Factory New)|P2": {
-    "price": 169.05,
+    "price": 168,
     "market_page": "https://skinport.com/market/knife/falchion-knife?item=Gamma%20Doppler&phase=3"
   },
   "\u2605 Falchion Knife | Gamma Doppler (Factory New)|P1": {
-    "price": 144.09,
+    "price": 146.55,
     "market_page": "https://skinport.com/market/knife/falchion-knife?item=Gamma%20Doppler&phase=2"
   },
   "\u2605 Falchion Knife | Doppler (Factory New)|Black Pearl": {
@@ -736,7 +748,7 @@
     "market_page": "https://skinport.com/market/knife/falchion-knife?item=Doppler&phase=8"
   },
   "\u2605 Falchion Knife | Doppler (Factory New)|Ruby": {
-    "price": 492.83,
+    "price": 540,
     "market_page": "https://skinport.com/market/knife/falchion-knife?item=Doppler&phase=7"
   },
   "\u2605 Falchion Knife | Doppler (Factory New)|Sapphire": {
@@ -744,23 +756,23 @@
     "market_page": "https://skinport.com/market/knife/falchion-knife?item=Doppler&phase=6"
   },
   "\u2605 Falchion Knife | Doppler (Factory New)|P4": {
-    "price": 253.99,
+    "price": 248.99,
     "market_page": "https://skinport.com/market/knife/falchion-knife?item=Doppler&phase=5"
   },
   "\u2605 Falchion Knife | Doppler (Factory New)|P3": {
-    "price": 241.99,
+    "price": 226.99,
     "market_page": "https://skinport.com/market/knife/falchion-knife?item=Doppler&phase=4"
   },
   "\u2605 Falchion Knife | Doppler (Factory New)|P2": {
-    "price": 276.8,
+    "price": 271.96,
     "market_page": "https://skinport.com/market/knife/falchion-knife?item=Doppler&phase=3"
   },
   "\u2605 Falchion Knife | Doppler (Factory New)|P1": {
-    "price": 215.98,
+    "price": 214.18,
     "market_page": "https://skinport.com/market/knife/falchion-knife?item=Doppler&phase=2"
   },
   "\u2605 Falchion Knife | Crimson Web (Well-Worn)|Std": {
-    "price": 121.11,
+    "price": 121.14,
     "market_page": "https://skinport.com/market/knife/falchion-knife?item=Crimson%20Web"
   },
   "\u2605 Falchion Knife | Crimson Web (Minimal Wear)|Std": {
@@ -768,11 +780,11 @@
     "market_page": "https://skinport.com/market/knife/falchion-knife?item=Crimson%20Web"
   },
   "\u2605 Falchion Knife | Crimson Web (Field-Tested)|Std": {
-    "price": 90.5,
+    "price": 79.72,
     "market_page": "https://skinport.com/market/knife/falchion-knife?item=Crimson%20Web"
   },
   "\u2605 Classic Knife | Slaughter (Minimal Wear)|Std": {
-    "price": 112.72,
+    "price": 113.8,
     "market_page": "https://skinport.com/market/knife/classic-knife?item=Slaughter"
   },
   "\u2605 Classic Knife | Slaughter (Field-Tested)|Std": {
@@ -788,19 +800,23 @@
     "market_page": "https://skinport.com/market/knife/classic-knife?item=Crimson%20Web"
   },
   "\u2605 Classic Knife | Crimson Web (Field-Tested)|Std": {
-    "price": 89.45,
+    "price": 108.99,
     "market_page": "https://skinport.com/market/knife/classic-knife?item=Crimson%20Web"
   },
   "\u2605 Classic Knife | Crimson Web (Battle-Scarred)|Std": {
-    "price": 111.65,
+    "price": 109.61,
     "market_page": "https://skinport.com/market/knife/classic-knife?item=Crimson%20Web"
   },
   "\u2605 Butterfly Knife | Slaughter (Minimal Wear)|Std": {
-    "price": 800,
+    "price": 922.97,
     "market_page": "https://skinport.com/market/knife/butterfly-knife?item=Slaughter"
   },
   "\u2605 Butterfly Knife | Slaughter (Field-Tested)|Std": {
     "price": 796,
+    "market_page": "https://skinport.com/market/knife/butterfly-knife?item=Slaughter"
+  },
+  "\u2605 Butterfly Knife | Slaughter (Factory New)|Std": {
+    "price": 1000,
     "market_page": "https://skinport.com/market/knife/butterfly-knife?item=Slaughter"
   },
   "\u2605 Butterfly Knife | Marble Fade (Factory New)|Std": {
@@ -808,23 +824,19 @@
     "market_page": "https://skinport.com/market/knife/butterfly-knife?item=Marble%20Fade"
   },
   "\u2605 Butterfly Knife | Crimson Web (Minimal Wear)|Std": {
-    "price": 734.75,
+    "price": 731.49,
     "market_page": "https://skinport.com/market/knife/butterfly-knife?item=Crimson%20Web"
   },
   "\u2605 Butterfly Knife | Crimson Web (Field-Tested)|Std": {
-    "price": 472.49,
+    "price": 486.31,
     "market_page": "https://skinport.com/market/knife/butterfly-knife?item=Crimson%20Web"
   },
   "\u2605 Butterfly Knife | Crimson Web (Battle-Scarred)|Std": {
-    "price": 474.46,
+    "price": 447.47,
     "market_page": "https://skinport.com/market/knife/butterfly-knife?item=Crimson%20Web"
   },
   "\u2605 Bowie Knife | Slaughter (Minimal Wear)|Std": {
-    "price": 108.92,
-    "market_page": "https://skinport.com/market/knife/bowie-knife?item=Slaughter"
-  },
-  "\u2605 Bowie Knife | Slaughter (Field-Tested)|Std": {
-    "price": 125.89,
+    "price": 126.88,
     "market_page": "https://skinport.com/market/knife/bowie-knife?item=Slaughter"
   },
   "\u2605 Bowie Knife | Slaughter (Factory New)|Std": {
@@ -832,11 +844,11 @@
     "market_page": "https://skinport.com/market/knife/bowie-knife?item=Slaughter"
   },
   "\u2605 Bowie Knife | Marble Fade (Factory New)|Std": {
-    "price": 106.5,
+    "price": 100.53,
     "market_page": "https://skinport.com/market/knife/bowie-knife?item=Marble%20Fade"
   },
   "\u2605 Bowie Knife | Gamma Doppler (Factory New)|Emerald": {
-    "price": 300,
+    "price": 295.89,
     "market_page": "https://skinport.com/market/knife/bowie-knife?item=Gamma%20Doppler&phase=9"
   },
   "\u2605 Bowie Knife | Gamma Doppler (Factory New)|P4": {
@@ -844,7 +856,7 @@
     "market_page": "https://skinport.com/market/knife/bowie-knife?item=Gamma%20Doppler&phase=5"
   },
   "\u2605 Bowie Knife | Gamma Doppler (Factory New)|P3": {
-    "price": 119.35,
+    "price": 119.99,
     "market_page": "https://skinport.com/market/knife/bowie-knife?item=Gamma%20Doppler&phase=4"
   },
   "\u2605 Bowie Knife | Gamma Doppler (Factory New)|P2": {
@@ -852,11 +864,11 @@
     "market_page": "https://skinport.com/market/knife/bowie-knife?item=Gamma%20Doppler&phase=3"
   },
   "\u2605 Bowie Knife | Gamma Doppler (Factory New)|P1": {
-    "price": 138.48,
+    "price": 140.67,
     "market_page": "https://skinport.com/market/knife/bowie-knife?item=Gamma%20Doppler&phase=2"
   },
   "\u2605 Bowie Knife | Doppler (Factory New)|Black Pearl": {
-    "price": 794.76,
+    "price": 802.42,
     "market_page": "https://skinport.com/market/knife/bowie-knife?item=Doppler&phase=8"
   },
   "\u2605 Bowie Knife | Doppler (Factory New)|Ruby": {
@@ -864,27 +876,27 @@
     "market_page": "https://skinport.com/market/knife/bowie-knife?item=Doppler&phase=7"
   },
   "\u2605 Bowie Knife | Doppler (Factory New)|Sapphire": {
-    "price": 293.9,
+    "price": 337.61,
     "market_page": "https://skinport.com/market/knife/bowie-knife?item=Doppler&phase=6"
   },
   "\u2605 Bowie Knife | Doppler (Factory New)|P4": {
-    "price": 201.5,
+    "price": 203.45,
     "market_page": "https://skinport.com/market/knife/bowie-knife?item=Doppler&phase=5"
   },
   "\u2605 Bowie Knife | Doppler (Factory New)|P3": {
-    "price": 213.99,
+    "price": 184.05,
     "market_page": "https://skinport.com/market/knife/bowie-knife?item=Doppler&phase=4"
   },
   "\u2605 Bowie Knife | Doppler (Factory New)|P2": {
-    "price": 197.61,
+    "price": 196.92,
     "market_page": "https://skinport.com/market/knife/bowie-knife?item=Doppler&phase=3"
   },
   "\u2605 Bowie Knife | Doppler (Factory New)|P1": {
-    "price": 208.16,
+    "price": 205.99,
     "market_page": "https://skinport.com/market/knife/bowie-knife?item=Doppler&phase=2"
   },
   "\u2605 Bowie Knife | Crimson Web (Minimal Wear)|Std": {
-    "price": 117.99,
+    "price": 146.77,
     "market_page": "https://skinport.com/market/knife/bowie-knife?item=Crimson%20Web"
   },
   "\u2605 Bowie Knife | Crimson Web (Field-Tested)|Std": {
@@ -896,19 +908,19 @@
     "market_page": "https://skinport.com/market/knife/bowie-knife?item=Crimson%20Web"
   },
   "\u2605 Bayonet | Slaughter (Minimal Wear)|Std": {
-    "price": 195,
+    "price": 196.45,
     "market_page": "https://skinport.com/market/knife/bayonet?item=Slaughter"
   },
   "\u2605 Bayonet | Slaughter (Field-Tested)|Std": {
-    "price": 231.11,
+    "price": 231.16,
     "market_page": "https://skinport.com/market/knife/bayonet?item=Slaughter"
   },
   "\u2605 Bayonet | Slaughter (Factory New)|Std": {
-    "price": 259.63,
+    "price": 249.63,
     "market_page": "https://skinport.com/market/knife/bayonet?item=Slaughter"
   },
   "\u2605 Bayonet | Marble Fade (Factory New)|Std": {
-    "price": 221.55,
+    "price": 226.59,
     "market_page": "https://skinport.com/market/knife/bayonet?item=Marble%20Fade"
   },
   "\u2605 Bayonet | Gamma Doppler (Factory New)|P4": {
@@ -916,11 +928,11 @@
     "market_page": "https://skinport.com/market/knife/bayonet?item=Gamma%20Doppler&phase=5"
   },
   "\u2605 Bayonet | Gamma Doppler (Factory New)|P3": {
-    "price": 321.73,
+    "price": 324.84,
     "market_page": "https://skinport.com/market/knife/bayonet?item=Gamma%20Doppler&phase=4"
   },
   "\u2605 Bayonet | Gamma Doppler (Factory New)|P2": {
-    "price": 406.24,
+    "price": 370.43,
     "market_page": "https://skinport.com/market/knife/bayonet?item=Gamma%20Doppler&phase=3"
   },
   "\u2605 Bayonet | Gamma Doppler (Factory New)|P1": {
@@ -928,7 +940,7 @@
     "market_page": "https://skinport.com/market/knife/bayonet?item=Gamma%20Doppler&phase=2"
   },
   "\u2605 Bayonet | Doppler (Factory New)|Sapphire": {
-    "price": 859.18,
+    "price": 867.47,
     "market_page": "https://skinport.com/market/knife/bayonet?item=Doppler&phase=6"
   },
   "\u2605 Bayonet | Doppler (Factory New)|P4": {
@@ -936,7 +948,7 @@
     "market_page": "https://skinport.com/market/knife/bayonet?item=Doppler&phase=5"
   },
   "\u2605 Bayonet | Doppler (Factory New)|P3": {
-    "price": 281.64,
+    "price": 294.99,
     "market_page": "https://skinport.com/market/knife/bayonet?item=Doppler&phase=4"
   },
   "\u2605 Bayonet | Doppler (Factory New)|P2": {
@@ -944,7 +956,7 @@
     "market_page": "https://skinport.com/market/knife/bayonet?item=Doppler&phase=3"
   },
   "\u2605 Bayonet | Doppler (Factory New)|P1": {
-    "price": 250.29,
+    "price": 298.99,
     "market_page": "https://skinport.com/market/knife/bayonet?item=Doppler&phase=2"
   },
   "\u2605 Bayonet | Crimson Web (Well-Worn)|Std": {
@@ -952,7 +964,7 @@
     "market_page": "https://skinport.com/market/knife/bayonet?item=Crimson%20Web"
   },
   "\u2605 Bayonet | Crimson Web (Minimal Wear)|Std": {
-    "price": 258.99,
+    "price": 249.99,
     "market_page": "https://skinport.com/market/knife/bayonet?item=Crimson%20Web"
   },
   "\u2605 Bayonet | Crimson Web (Field-Tested)|Std": {
@@ -963,48 +975,28 @@
     "price": 195,
     "market_page": "https://skinport.com/market/knife/bayonet?item=Crimson%20Web"
   },
-  "\u2605 Survival Knife | Crimson Web (Battle-Scarred)|Std": {
-    "price": 100.99,
-    "market_page": "https://skinport.com/market/knife/survival-knife?item=Crimson%20Web"
-  },
-  "\u2605 Survival Knife | Crimson Web (Factory New)|Std": {
-    "price": 400,
-    "market_page": "https://skinport.com/market/knife/survival-knife?item=Crimson%20Web"
-  },
-  "\u2605 Survival Knife | Crimson Web (Field-Tested)|Std": {
-    "price": 65.49,
-    "market_page": "https://skinport.com/market/knife/survival-knife?item=Crimson%20Web"
-  },
-  "\u2605 Survival Knife | Crimson Web (Minimal Wear)|Std": {
-    "price": 101.45,
-    "market_page": "https://skinport.com/market/knife/survival-knife?item=Crimson%20Web"
-  },
-  "\u2605 Survival Knife | Crimson Web (Well-Worn)|Std": {
-    "price": 82.83,
-    "market_page": "https://skinport.com/market/knife/survival-knife?item=Crimson%20Web"
-  },
   "\u2605 Survival Knife | Doppler (Factory New)|P1": {
-    "price": 120,
+    "price": 125,
     "market_page": "https://skinport.com/market/knife/survival-knife?item=Doppler&phase=2"
   },
   "\u2605 Survival Knife | Doppler (Factory New)|P2": {
-    "price": 149.11,
+    "price": 149.52,
     "market_page": "https://skinport.com/market/knife/survival-knife?item=Doppler&phase=3"
   },
   "\u2605 Survival Knife | Doppler (Factory New)|P3": {
-    "price": 155.99,
+    "price": 144.99,
     "market_page": "https://skinport.com/market/knife/survival-knife?item=Doppler&phase=4"
   },
   "\u2605 Survival Knife | Doppler (Factory New)|P4": {
-    "price": 140,
+    "price": 139,
     "market_page": "https://skinport.com/market/knife/survival-knife?item=Doppler&phase=5"
   },
   "\u2605 Survival Knife | Doppler (Factory New)|Sapphire": {
-    "price": 272.99,
+    "price": 271.99,
     "market_page": "https://skinport.com/market/knife/survival-knife?item=Doppler&phase=6"
   },
   "\u2605 Survival Knife | Doppler (Factory New)|Ruby": {
-    "price": 320,
+    "price": 340,
     "market_page": "https://skinport.com/market/knife/survival-knife?item=Doppler&phase=7"
   },
   "\u2605 Survival Knife | Doppler (Factory New)|Black Pearl": {
@@ -1012,15 +1004,15 @@
     "market_page": "https://skinport.com/market/knife/survival-knife?item=Doppler&phase=8"
   },
   "\u2605 Survival Knife | Marble Fade (Factory New)|Std": {
-    "price": 80.84,
+    "price": 93.99,
     "market_page": "https://skinport.com/market/knife/survival-knife?item=Marble%20Fade"
   },
   "\u2605 Survival Knife | Slaughter (Factory New)|Std": {
-    "price": 94.97,
+    "price": 93.09,
     "market_page": "https://skinport.com/market/knife/survival-knife?item=Slaughter"
   },
   "\u2605 Survival Knife | Slaughter (Field-Tested)|Std": {
-    "price": 104.06,
+    "price": 81.39,
     "market_page": "https://skinport.com/market/knife/survival-knife?item=Slaughter"
   },
   "\u2605 Survival Knife | Slaughter (Minimal Wear)|Std": {
@@ -1028,35 +1020,39 @@
     "market_page": "https://skinport.com/market/knife/survival-knife?item=Slaughter"
   },
   "\u2605 Talon Knife | Crimson Web (Field-Tested)|Std": {
-    "price": 240,
+    "price": 235,
     "market_page": "https://skinport.com/market/knife/talon-knife?item=Crimson%20Web"
   },
   "\u2605 Talon Knife | Crimson Web (Minimal Wear)|Std": {
-    "price": 362.48,
+    "price": 365.98,
+    "market_page": "https://skinport.com/market/knife/talon-knife?item=Crimson%20Web"
+  },
+  "\u2605 Talon Knife | Crimson Web (Well-Worn)|Std": {
+    "price": 219.72,
     "market_page": "https://skinport.com/market/knife/talon-knife?item=Crimson%20Web"
   },
   "\u2605 Talon Knife | Doppler (Factory New)|P1": {
-    "price": 540.5,
+    "price": 516.7,
     "market_page": "https://skinport.com/market/knife/talon-knife?item=Doppler&phase=2"
   },
   "\u2605 Talon Knife | Doppler (Factory New)|P2": {
-    "price": 686.6,
+    "price": 683.34,
     "market_page": "https://skinport.com/market/knife/talon-knife?item=Doppler&phase=3"
   },
   "\u2605 Talon Knife | Doppler (Factory New)|P3": {
-    "price": 520,
+    "price": 549.81,
     "market_page": "https://skinport.com/market/knife/talon-knife?item=Doppler&phase=4"
   },
   "\u2605 Talon Knife | Doppler (Factory New)|P4": {
-    "price": 649.7,
+    "price": 642.04,
     "market_page": "https://skinport.com/market/knife/talon-knife?item=Doppler&phase=5"
   },
   "\u2605 Talon Knife | Marble Fade (Factory New)|Std": {
-    "price": 362.25,
+    "price": 375,
     "market_page": "https://skinport.com/market/knife/talon-knife?item=Marble%20Fade"
   },
   "\u2605 Talon Knife | Slaughter (Factory New)|Std": {
-    "price": 448.63,
+    "price": 452.96,
     "market_page": "https://skinport.com/market/knife/talon-knife?item=Slaughter"
   },
   "\u2605 Talon Knife | Slaughter (Field-Tested)|Std": {
@@ -1064,15 +1060,15 @@
     "market_page": "https://skinport.com/market/knife/talon-knife?item=Slaughter"
   },
   "\u2605 Talon Knife | Slaughter (Minimal Wear)|Std": {
-    "price": 353.8,
+    "price": 368.81,
     "market_page": "https://skinport.com/market/knife/talon-knife?item=Slaughter"
   },
   "\u2605 Ursus Knife | Crimson Web (Battle-Scarred)|Std": {
-    "price": 77.85,
+    "price": 77.84,
     "market_page": "https://skinport.com/market/knife/ursus-knife?item=Crimson%20Web"
   },
   "\u2605 Ursus Knife | Crimson Web (Field-Tested)|Std": {
-    "price": 105.99,
+    "price": 104.99,
     "market_page": "https://skinport.com/market/knife/ursus-knife?item=Crimson%20Web"
   },
   "\u2605 Ursus Knife | Crimson Web (Minimal Wear)|Std": {
@@ -1080,7 +1076,7 @@
     "market_page": "https://skinport.com/market/knife/ursus-knife?item=Crimson%20Web"
   },
   "\u2605 Ursus Knife | Crimson Web (Well-Worn)|Std": {
-    "price": 165.33,
+    "price": 166.93,
     "market_page": "https://skinport.com/market/knife/ursus-knife?item=Crimson%20Web"
   },
   "\u2605 Ursus Knife | Doppler (Factory New)|P1": {
@@ -1088,15 +1084,15 @@
     "market_page": "https://skinport.com/market/knife/ursus-knife?item=Doppler&phase=2"
   },
   "\u2605 Ursus Knife | Doppler (Factory New)|P2": {
-    "price": 178.84,
+    "price": 175.76,
     "market_page": "https://skinport.com/market/knife/ursus-knife?item=Doppler&phase=3"
   },
   "\u2605 Ursus Knife | Doppler (Factory New)|P3": {
-    "price": 169.8,
+    "price": 188.99,
     "market_page": "https://skinport.com/market/knife/ursus-knife?item=Doppler&phase=4"
   },
   "\u2605 Ursus Knife | Doppler (Factory New)|P4": {
-    "price": 169.99,
+    "price": 163.38,
     "market_page": "https://skinport.com/market/knife/ursus-knife?item=Doppler&phase=5"
   },
   "\u2605 Ursus Knife | Doppler (Factory New)|Sapphire": {
@@ -1112,19 +1108,19 @@
     "market_page": "https://skinport.com/market/knife/ursus-knife?item=Doppler&phase=8"
   },
   "\u2605 Ursus Knife | Marble Fade (Factory New)|Std": {
-    "price": 103.18,
+    "price": 105.58,
     "market_page": "https://skinport.com/market/knife/ursus-knife?item=Marble%20Fade"
   },
   "\u2605 Ursus Knife | Slaughter (Factory New)|Std": {
-    "price": 139.44,
+    "price": 138.99,
     "market_page": "https://skinport.com/market/knife/ursus-knife?item=Slaughter"
   },
   "\u2605 Ursus Knife | Slaughter (Field-Tested)|Std": {
-    "price": 162.43,
+    "price": 162.87,
     "market_page": "https://skinport.com/market/knife/ursus-knife?item=Slaughter"
   },
   "\u2605 Ursus Knife | Slaughter (Minimal Wear)|Std": {
-    "price": 116.22,
+    "price": 104.84,
     "market_page": "https://skinport.com/market/knife/ursus-knife?item=Slaughter"
   }
 }
