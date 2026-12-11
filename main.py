@@ -27,15 +27,17 @@ def load_history():
         return {}
 
     try:
+
         with open(
             HISTORY_FILE,
             "r",
             encoding="utf-8"
-        ) as f:
+        ) as file:
 
-            return json.load(f)
+            return json.load(file)
 
     except Exception:
+
         return {}
 
 
@@ -45,11 +47,11 @@ def save_history(data):
         HISTORY_FILE,
         "w",
         encoding="utf-8"
-    ) as f:
+    ) as file:
 
         json.dump(
             data,
-            f,
+            file,
             indent=2
         )
 
@@ -97,7 +99,7 @@ def fetch_sales_history(names):
 
     for item in response.json():
 
-        # csak a normál aggregált rekordot használjuk
+        # csak a normál aggregált history kell
         if item.get("version") is None:
 
             history[
@@ -125,9 +127,7 @@ def is_knife(item):
     return "/market/knife/" in market_page.lower()
 
 
-def scan():
-
-    history = load_history()
+def build_deals(history):
 
     market = fetch_market()
 
@@ -166,8 +166,13 @@ def scan():
         ):
             continue
 
-        price = item.get("min_price")
-        reference = item.get("suggested_price")
+        price = item.get(
+            "min_price"
+        )
+
+        reference = item.get(
+            "suggested_price"
+        )
 
         if price is None:
             continue
@@ -182,7 +187,9 @@ def scan():
             item.get("version")
         )
 
-        quantity = item.get("quantity")
+        quantity = item.get(
+            "quantity"
+        )
 
         market_page = item.get(
             "market_page"
@@ -220,7 +227,7 @@ def scan():
                 "discount": discount,
                 "savings": savings,
                 "quantity": quantity,
-                "link": market_page,
+                "market_page": market_page,
                 "score": score
             }
         )
@@ -259,27 +266,18 @@ def scan():
                 "new_price": price,
                 "drop_eur": drop_eur,
                 "drop_pct": drop_pct,
-                "link": market_page
+                "market_page": market_page
             }
         )
 
-    save_history(current_state)
+    return deals, drops, current_state
 
-    deals.sort(
-        key=lambda x: x["score"],
-        reverse=True
-    )
 
-    top_deals = deals[:TOP_RESULTS]
-
-    top_names = [
-        d["name"]
-        for d in top_deals
-    ]
-
-    sales_history = fetch_sales_history(
-        top_names
-    )
+def build_report(
+    deals,
+    drops,
+    sales_history
+):
 
     report = []
 
@@ -311,7 +309,9 @@ def scan():
         "🥉"
     ]
 
-    for idx, deal in enumerate(top_deals):
+    for idx, deal in enumerate(
+        deals[:TOP_RESULTS]
+    ):
 
         history_data = sales_history.get(
             deal["name"]
@@ -395,12 +395,10 @@ def scan():
 
         report.append("")
 
-        report.append(
-            "Market:"
-        )
+        report.append("Market:")
 
         report.append(
-            deal["link"]
+            deal["market_page"]
         )
 
         report.append("")
@@ -426,6 +424,34 @@ def scan():
 
         for drop in drops[:10]:
 
+            history_data = sales_history.get(
+                drop["name"]
+            )
+
+            avg_7d = None
+            avg_30d = None
+            volume_30d = None
+
+            if history_data:
+
+                avg_7d = (
+                    history_data
+                    .get("last_7_days", {})
+                    .get("avg")
+                )
+
+                avg_30d = (
+                    history_data
+                    .get("last_30_days", {})
+                    .get("avg")
+                )
+
+                volume_30d = (
+                    history_data
+                    .get("last_30_days", {})
+                    .get("volume")
+                )
+
             report.append(
                 f"{drop['name']}"
             )
@@ -447,11 +473,31 @@ def scan():
             report.append("")
 
             report.append(
+                f"7d Avg €{avg_7d:.0f}"
+                if avg_7d
+                else "7d Avg N/A"
+            )
+
+            report.append(
+                f"30d Avg €{avg_30d:.0f}"
+                if avg_30d
+                else "30d Avg N/A"
+            )
+
+            report.append(
+                f"30d Sales: {volume_30d}"
+                if volume_30d
+                else "30d Sales: N/A"
+            )
+
+            report.append("")
+
+            report.append(
                 "Market:"
             )
 
             report.append(
-                drop["link"]
+                drop["market_page"]
             )
 
             report.append("")
@@ -462,8 +508,45 @@ def scan():
 
             report.append("")
 
+    return "\n".join(report)
+
+
+def scan():
+
+    history = load_history()
+
+    deals, drops, current_state = build_deals(
+        history
+    )
+
+    save_history(
+        current_state
+    )
+
+    deals.sort(
+        key=lambda x: x["score"],
+        reverse=True
+    )
+
+    top_names = list(
+        {
+            d["name"]
+            for d in deals[:TOP_RESULTS]
+        }
+    )
+
+    sales_history = fetch_sales_history(
+        top_names
+    )
+
+    report = build_report(
+        deals,
+        drops,
+        sales_history
+    )
+
     send_email(
-        "\n".join(report)
+        report
     )
 
 
